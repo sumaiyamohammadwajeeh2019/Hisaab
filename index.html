@@ -13,7 +13,6 @@
 .catBtn{flex:1;padding:13px;border:0;border-radius:18px;font-weight:900;font-size:13px;cursor:pointer;background:#f1f5f9;color:#555}
 .catBtn.activeIslamic{background:linear-gradient(135deg,#006A4E,#00a97a);color:#fff;box-shadow:0 4px 12px rgba(0,106,78,.4)}
 .catBtn.activeLife{background:linear-gradient(135deg,#0f766e,#0f2043);color:#fff;box-shadow:0 4px 12px rgba(15,32,67,.4)}
-/* COMMON PRINT - MAJHKHANE */
 .commonPrint{display:flex;gap:8px;margin:0 10px 10px;padding:10px;background:#0f2043;border-radius:16px;align-items:center;justify-content:space-between}
 .commonPrint span{color:#fff;font-size:12px;font-weight:800}
 .commonPrint button{flex:1;background:#FFD700;color:#000;border:0;padding:10px;border-radius:12px;font-weight:900;font-size:13px;cursor:pointer}
@@ -42,19 +41,43 @@ label{font-size:12px;font-weight:700;color:#333;display:block;margin-top:11px}in
 .tasbih-circle{width:190px;height:190px;border-radius:50%;background:conic-gradient(from 0deg,#006A4E,#00c853,#006A4E);color:#fff;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900;margin:16px auto;box-shadow:0 12px 25px rgba(0,106,78,.4),inset 0 0 0 10px rgba(255,255,255,.15);cursor:pointer;user-select:none}
 .price-box{background:linear-gradient(135deg,#fff8e1,#fffde7);border:1.5px solid #ffe082;padding:12px;border-radius:16px;margin-top:12px}
 .stat-row{display:flex;gap:8px;margin-top:12px}.stat{flex:1;background:#f8f9fa;border-radius:14px;padding:10px;text-align:center}.stat b{font-size:14px;color:#006A4E;display:block}.stat span{font-size:10px;color:#888}
+.tax-hero{background:linear-gradient(135deg,#0f5132,#198754);color:#fff;border-radius:18px;padding:14px;text-align:center}
+.tax-hero b{font-size:28px;display:block}
+.tax-year{display:flex;gap:6px;overflow-x:auto;margin-top:10px;padding-bottom:2px}
+.tax-year div{flex:1;min-width:78px;border:2px solid #e2e8f0;border-radius:12px;padding:9px 4px;text-align:center;font-size:12px;font-weight:800;cursor:pointer;background:#f8fafc;white-space:nowrap}
+.tax-year div.active{border-color:#006A4E;background:#e8f5e9}
+.tax-cat{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.tax-cat-item{display:flex;gap:10px;align-items:center;border:2px solid #eef2f7;border-radius:14px;padding:10px;cursor:pointer}
+.tax-cat-item.active{border-color:#006A4E;background:#e8f5e9}
+.tax-loc{display:flex;gap:6px;margin-top:8px}
+.tax-loc div{flex:1;border:2px solid #eef2f7;border-radius:12px;padding:9px 4px;text-align:center;font-size:11px;font-weight:700;cursor:pointer}
+.tax-loc div.active{border-color:#006A4E;background:#e8f5e9}
+.tax-step{display:flex;justify-content:space-between;align-items:center;background:#f8fafc;border-radius:12px;padding:10px;margin-top:8px}
+.tax-step button{width:36px;height:36px;border-radius:50%;border:0;background:#006A4E;color:#fff;font-size:20px;cursor:pointer}
+.tax-chat{background:#fff;border-radius:14px;padding:10px;font-size:13px;line-height:1.6;white-space:pre-line;border:1px solid #e2e8f0;margin-top:8px}
+.tax-chip{border:1px solid #c7d2fe;background:#fff;border-radius:20px;padding:6px 10px;font-size:11px;margin:4px 4px 0 0;cursor:pointer;display:inline-block}
+.tax-cam{border:2px dashed #94a3b8;border-radius:14px;padding:12px;text-align:center;background:#f8fafc;margin-top:8px}
+.tax-cam img{width:100%;max-height:200px;object-fit:contain;border-radius:10px;display:none;margin-top:8px}
+.tax-tin-result{border-radius:12px;padding:10px;font-size:12px;line-height:1.6;margin-top:8px;display:none}
+.tax-tin-result.ok{background:#dcfce7;border:1px solid #86efac}
+.tax-tin-result.bad{background:#fee2e2;border:1px solid #fca5a5}
+.tax-govt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.tax-govt a{display:block;text-decoration:none;background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:14px;padding:12px 6px;text-align:center}
+.tax-govt a b{font-size:12px;color:#111;display:block;margin-top:4px}
+.tax-govt a small{font-size:10px;color:#666;background:none;padding:0}
+.tax-warn{background:#fef2f2;border:1px solid #fca5a5;border-radius:12px;padding:10px;font-size:11px;line-height:1.6;color:#991b1b;margin-top:8px}
 @media print{body{max-width:100%}.header,.tabs,.topTools,.btn,.share,.footer,.subTabs,.catBar,.commonPrint{display:none!important}.panel{display:none!important}.panel.printActive{display:block!important}.card{box-shadow:none;border:1px solid #ddd}.printHeader{display:block!important;text-align:center;margin-bottom:10px}}
 .printHeader{display:none}
 </style></head><body>
 <div class="header"><h1>🌟 Hisaab - Calculators 12in1</h1><p data-bn="ইসলামিক 5in1 + লাইফ 7in1 • Developed by Dr. Sumaiya Mohammad, Bangladesh" data-en="Islamic 5in1 + Life 7in1 • Developed by Dr. Sumaiya Mohammad, Bangladesh">Islamic 5in1 + Life 7in1 • Developed by Dr. Sumaiya Mohammad, Bangladesh</p>
 <div class="topTools"><button class="toolBtn active" id="btnBN" onclick="setLang('bn')">🇧🇩 বাংলা</button><button class="toolBtn" id="btnEN" onclick="setLang('en')">🇬🇧 English</button><button class="toolBtn" onclick="shareApp()">📱 <span data-bn="শেয়ার" data-en="Share">Share</span></button></div></div>
-<div class="printHeader"><h2>Youth - Calculators 12in1</h2><p>Developed by Dr. Sumaiya Mohammad, Bangladesh</p><p id="printDate"></p><h3 id="printTitle"></h3></div>
+<div class="printHeader"><h2>Hisaab - Calculators 12in1</h2><p>Developed by Dr. Sumaiya Mohammad, Bangladesh</p><p id="printDate"></p><h3 id="printTitle"></h3></div>
 
 <div class="catBar">
 <button class="catBtn" id="catIslamic" onclick="showCategory('islamic')">🕌 <span data-bn="ইসলামিক 5in1" data-en="Islamic 5in1">Islamic 5in1</span></button>
 <button class="catBtn activeLife" id="catLife" onclick="showCategory('life')">🏡 <span data-bn="লাইফ 7in1" data-en="Life 7in1">Life 7in1</span></button>
 </div>
 
-<!-- COMMON PRINT - CALCULATOR ER MAJHKHANE -->
 <div class="commonPrint"><span id="commonPrintLabel">🖨️ Tax - Print</span><button onclick="printCurrent()">🖨️ <span data-bn="প্রিন্ট করুন" data-en="Print Now">Print Now</span></button><button onclick="shareApp()">📱 <span data-bn="শেয়ার" data-en="Share">Share</span></button></div>
 
 <div class="tabs" id="tabsIslamic">
@@ -75,12 +98,87 @@ label{font-size:12px;font-weight:700;color:#333;display:block;margin-top:11px}in
 <div class="tab" onclick="showTab(event,'bari','life')">🏗️<br><span data-bn="বাড়ি" data-en="BUILDING">BUILDING</span></div>
 </div>
 
-<!-- TAX -->
-<div id="tax" class="panel active"><div class="card"><h3>🧾 <span data-bn="আয়কর ২০২৫-২৬" data-en="Income Tax 2025-26">Income Tax 2025-26</span></h3><small>NBR Finance Ordinance 2025 • AY 26-27</small><div class="stat-row"><div class="stat"><b>3.75L</b><span data-bn="করমুক্ত" data-en="Tax Free">Tax Free</span></div><div class="stat"><b>30%</b><span data-bn="সর্বোচ্চ" data-en="Max Slab">Max Slab</span></div><div class="stat"><b>1 Min</b><span data-bn="হিসাব" data-en="Calc Time">Calc Time</span></div></div>
-<label data-bn="বার্ষিক আয় ৳" data-en="Yearly Income ৳">Yearly Income ৳</label><input type="number" id="t_inc" value="800000">
-<label data-bn="করমুক্ত সীমা" data-en="Tax Free Limit">Tax Free Limit</label><select id="t_cat"><option value="375000">General 3.75L</option><option value="425000">Female / 65+ 4.25L</option><option value="500000">Disabled 5L</option></select>
-<label><input type="checkbox" id="t_sal" checked> <span data-bn="চাকুরীজীবি (১/৩ ছাড়)" data-en="Salaried (1/3 Exemption)">Salaried (1/3 Exemption)</span></label>
-<button class="btn btn-tax" onclick="calcTax()" data-bn="✨ ট্যাক্স বের করুন" data-en="✨ Calculate Tax">Calculate Tax</button><div id="t_res" class="result">Result here</div><button class="btn btn-print" onclick="printTab('tax')">🖨️ <span data-bn="প্রিন্ট - ট্যাক্স" data-en="Print - Tax">Print - Tax</span></button></div></div>
+<!-- TAX - NEW -->
+<div id="tax" class="panel active">
+<div class="card">
+<h3>🧾 <span data-bn="আয়কর - সব বছর" data-en="Income Tax - All Years">Income Tax - All Years</span></h3><small>NBR • <span id="taxTopYear">2025-26 • AY 2026-27</span></small>
+<div class="tax-hero" style="margin-top:10px"><span data-bn="আপনার মোট কর" data-en="Your Total Tax">Your Total Tax</span><b id="t_dueHero">৳ 0</b><span id="t_heroSub">প্রতি মাসে ৳ 0 • হার 0%</span></div>
+<div class="stat-row"><div class="stat"><b id="t_statTaxable">0</b><span data-bn="করযোগ্য আয়" data-en="Taxable Income">Taxable Income</span></div><div class="stat"><b id="t_statRebate">0</b><span data-bn="রিবেট" data-en="Rebate">Rebate</span></div><div class="stat"><b id="t_statCat">General</b><span id="t_statCatLimit">3,75,000</span></div></div>
+<div class="aiBox" style="margin-top:12px"><b data-bn="🤖 কৃত্রিম বুদ্ধিমত্তা সহায়ক" data-en="🤖 AI Assistant">AI Assistant</b><p class="small" data-bn="নির্বাচিত বছর অনুযায়ী উত্তর দেবে।" data-en="Answer will follow selected year.">Answer will follow selected year.</p>
+<div class="tax-chat" id="taxAiChat">আসসালামু আলাইকুম! আমি আপনার কর সহায়ক।</div>
+<div><span class="tax-chip" onclick="taxAskChip(this)" data-bn="আমার বেতন ৮০,০০০, কর কত?" data-en="My salary is 80,000, what is tax?">আমার বেতন ৮০,০০০, কর কত?</span><span class="tax-chip" onclick="taxAskChip(this)" data-bn="মহিলাদের করমুক্ত সীমা কত?" data-en="Female tax free limit?">মহিলাদের করমুক্ত সীমা কত?</span><span class="tax-chip" onclick="taxAskChip(this)" data-bn="কর কীভাবে কমাবো?" data-en="How to reduce tax?">কর কীভাবে কমাবো?</span><span class="tax-chip" onclick="taxAskChip(this)" data-bn="এই বছরের স্ল্যাব কী?" data-en="What is slab this year?">এই বছরের স্ল্যাব কী?</span></div>
+<div style="display:flex;gap:6px;margin-top:8px"><input type="text" id="taxAiInput" placeholder="লিখুন..." style="margin-top:0"><button class="btn" style="width:52px;margin-top:0;background:#dc2626" onclick="taxStartVoice()">🎤</button><button class="btn" style="width:52px;margin-top:0;background:#4f46e5" onclick="taxAskAI()">➤</button></div>
+<div style="display:flex;gap:6px;margin-top:6px"><button class="btn" style="margin-top:0;background:#fff;color:#4f46e5;border:1.5px solid #4f46e5" onclick="taxSpeakAI()" data-bn="উত্তরটি শুনুন" data-en="Listen Answer">উত্তরটি শুনুন</button><button class="btn" style="margin-top:0;background:#fff;color:#111;border:1.5px solid #ddd" onclick="taxStopSpeak()" data-bn="থামান" data-en="Stop">থামান</button></div>
+<p id="taxVoiceStatus" style="font-size:11px;color:#dc2626;margin-top:4px"></p></div>
+<div class="tax-cam"><div style="font-size:32px">📷</div><p style="font-size:12px" data-bn="বেতন স্লিপের ছবি তুলুন। ছবি কোথাও সংরক্ষণ হবে না।" data-en="Take photo of salary slip. Photo will NOT be saved anywhere.">বেতন স্লিপের ছবি তুলুন। ছবি কোথাও সংরক্ষণ হবে না।</p>
+<input type="file" id="taxCamInput" accept="image/*" capture="environment" style="display:none" onchange="taxOnPhoto(this)">
+<button class="btn btn-gold" onclick="document.getElementById('taxCamInput').click()" data-bn="ক্যামেরা খুলুন" data-en="Open Camera">ক্যামেরা খুলুন</button>
+<img id="taxCamPreview" alt=""><p id="taxCamResult" style="font-size:12px;margin-top:6px"></p>
+<div id="taxCamActions" style="display:none"><label data-bn="ছবিতে দেখা মাসিক বেতন লিখুন:" data-en="Enter monthly salary seen in photo:">ছবিতে দেখা মাসিক বেতন লিখুন:</label><input type="number" id="taxCamSalary" placeholder="64000"><button class="btn btn-tax" onclick="taxApplyCamSalary()" data-bn="এই বেতন দিয়ে হিসাব করুন" data-en="Calculate With This Salary">এই বেতন দিয়ে হিসাব করুন</button><button class="btn" style="background:#dc2626" onclick="taxDeletePhoto()" data-bn="ছবি মুছে ফেলুন" data-en="Delete Photo">ছবি মুছে ফেলুন</button></div></div>
+<div class="tax-warn" data-bn="সতর্কতা: ছবি সংরক্ষণ হবে না। ছবি আপনার ফোন, সার্ভার বা আমাদের কাছে কোথাও থাকবে না।" data-en="Warning: Photo will NOT be saved. Photo will NOT stay on your phone, server, or with us.">সতর্কতা: ছবি সংরক্ষণ হবে না। ছবি আপনার ফোন, সার্ভার বা আমাদের কাছে কোথাও থাকবে না।</div>
+<label data-bn="আয়বর্ষ নির্বাচন - সব বছর ব্যবহারযোগ্য" data-en="Select Income Year - Usable For All Years">Select Income Year - Usable For All Years</label>
+<div class="tax-year" id="taxYearPill">
+<div data-year="2023-24" onclick="taxSetYear(this,'2023-24')">2023-24</div>
+<div data-year="2024-25" onclick="taxSetYear(this,'2024-25')">2024-25</div>
+<div data-year="2025-26" class="active" onclick="taxSetYear(this,'2025-26')">2025-26 • <span data-bn="বর্তমান" data-en="Current">Current</span></div>
+<div data-year="2026-27" onclick="taxSetYear(this,'2026-27')">2026-27 • <span data-bn="প্রস্তাবিত" data-en="Proposed">Proposed</span></div>
+</div>
+<p class="small" id="taxYearInfo">2025-26 সালে সাধারণ করমুক্ত সীমা ৩,৭৫,০০০ টাকা।</p>
+<label data-bn="করদাতার শ্রেণী" data-en="Taxpayer Category">Taxpayer Category</label>
+<div class="tax-cat" id="taxCatList">
+<div class="tax-cat-item active" data-cat="general" onclick="taxSetCat(this,'general')">👤 <div><b data-bn="সাধারণ করদাতা" data-en="General Taxpayer">General Taxpayer</b><br><small class="tax-cat-limit">করমুক্ত: ৩,৭৫,০০০ টাকা</small></div></div>
+<div class="tax-cat-item" data-cat="female" onclick="taxSetCat(this,'female')">👩 <div><b data-bn="মহিলা করদাতা" data-en="Female Taxpayer">Female Taxpayer</b><br><small class="tax-cat-limit">করমুক্ত: ৪,২৫,০০০ টাকা</small></div></div>
+<div class="tax-cat-item" data-cat="senior" onclick="taxSetCat(this,'senior')">🧓 <div><b data-bn="জ্যেষ্ঠ নাগরিক (৬৫+)" data-en="Senior Citizen (65+)">Senior Citizen (65+)</b><br><small class="tax-cat-limit">করমুক্ত: ৪,২৫,০০০ টাকা</small></div></div>
+<div class="tax-cat-item" data-cat="third" onclick="taxSetCat(this,'third')">⚧️ <div><b data-bn="তৃতীয় লিঙ্গ" data-en="Third Gender">Third Gender</b><br><small class="tax-cat-limit">করমুক্ত: ৪,৭৫,০০০ টাকা</small></div></div>
+<div class="tax-cat-item" data-cat="disabled" onclick="taxSetCat(this,'disabled')">♿ <div><b data-bn="প্রতিবন্ধী" data-en="Person with Disability">Person with Disability</b><br><small class="tax-cat-limit">করমুক্ত: ৫,০০,০০০ টাকা</small></div></div>
+<div class="tax-cat-item" data-cat="freedom" onclick="taxSetCat(this,'freedom')">🎖️ <div><b data-bn="মুক্তিযোদ্ধা" data-en="Freedom Fighter">Freedom Fighter</b><br><small class="tax-cat-limit">করমুক্ত: ৫,০০,০০০ টাকা</small></div></div>
+</div>
+<label data-bn="প্রতিবন্ধী সন্তান / পোষ্য" data-en="Disabled Child / Dependent">Disabled Child / Dependent</label>
+<div class="tax-step"><div><b data-bn="কতজন?" data-en="How many?">How many?</b><br><span class="small" data-bn="প্রতি জন +৫০,০০০ টাকা" data-en="Per person +50,000 Taka">Per person +50,000 Taka</span></div><div style="display:flex;gap:10px;align-items:center"><button onclick="taxChangeDep(-1)">-</button><b id="taxDepCount">০</b><button onclick="taxChangeDep(1)">+</button></div></div>
+<label data-bn="অবস্থান" data-en="Location">Location</label>
+<div class="tax-loc" id="taxLocList">
+<div class="active" data-loc="dhaka" onclick="taxSetLoc(this,'dhaka')">📍 <span data-bn="ঢাকা / চট্টগ্রাম" data-en="Dhaka / Chattogram">Dhaka / Chattogram</span><br><small class="tax-loc-min">৫,০০০</small></div>
+<div data-loc="otherCity" onclick="taxSetLoc(this,'otherCity')">📍 <span data-bn="অন্য সিটি" data-en="Other City">Other City</span><br><small class="tax-loc-min">৪,০০০</small></div>
+<div data-loc="outside" onclick="taxSetLoc(this,'outside')">📍 <span data-bn="সিটির বাইরে" data-en="Outside City">Outside City</span><br><small class="tax-loc-min">৩,০০০</small></div>
+</div>
+<p class="small" id="taxMinShow" style="color:#006A4E;font-weight:800">প্রযোজ্য ন্যূনতম কর: ৫,০০০ টাকা</p>
+<label data-bn="মাসিক মোট বেতন" data-en="Monthly Gross Salary">Monthly Gross Salary</label><input type="number" id="t_monthly" value="64000" oninput="calcTax()">
+<label data-bn="বছরে মোট বোনাস" data-en="Total Yearly Bonus">Total Yearly Bonus</label><input type="number" id="t_bonus" value="130000" oninput="calcTax()">
+<label data-bn="বার্ষিক অন্যান্য আয়" data-en="Annual Other Income">Annual Other Income</label><input type="number" id="t_other" value="0" oninput="calcTax()">
+<label data-bn="মোট বিনিয়োগ (ডিপিএস, সঞ্চয়পত্র, বীমা)" data-en="Total Investment (DPS, Sanchaypatra, Insurance)">Total Investment (DPS, Sanchaypatra, Insurance)</label><input type="number" id="t_invest" value="0" oninput="calcTax()">
+<button class="btn btn-tax" onclick="calcTax()" data-bn="✨ ট্যাক্স বের করুন" data-en="✨ Calculate Tax">Calculate Tax</button>
+<div id="t_res" class="result">Result here</div>
+<div id="t_slab" class="result" style="background:#eef2ff;border-color:#a5b4fc"></div>
+<button class="btn btn-print" onclick="printTab('tax')">🖨️ <span data-bn="প্রিন্ট - ট্যাক্স" data-en="Print - Tax">Print - Tax</span></button>
+</div>
+<div class="card" style="background:linear-gradient(135deg,#fff7ed,#fef3c7)">
+<h3 data-bn="টিআইএন যাচাই ও অডিট অনুসন্ধান" data-en="TIN Verification & Audit Search">TIN Verification & Audit Search</h3>
+<p class="small" data-bn="আপনার ১২ সংখ্যার টিআইএন নম্বর লিখুন।" data-en="Enter your 12-digit TIN number.">Enter your 12-digit TIN number.</p>
+<label data-bn="টিআইএন নম্বর (১২ সংখ্যা)" data-en="TIN Number (12 Digits)">TIN Number (12 Digits)</label>
+<input type="text" id="taxTinInput" placeholder="যেমন: 123456789012" maxlength="12" inputmode="numeric" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+<div style="display:flex;gap:6px"><button class="btn btn-gold" style="flex:2" onclick="taxCheckTIN()" data-bn="টিআইএন যাচাই করুন" data-en="Verify TIN">Verify TIN</button><button class="btn" style="flex:1;background:#fff;color:#111;border:1.5px solid #ddd" onclick="taxClearTIN()" data-bn="মুছুন" data-en="Clear">Clear</button></div>
+<div id="taxTinResult" class="tax-tin-result"></div>
+<p class="small" data-bn="দ্রষ্টব্য: এই অ্যাপ আপনার টিআইএন সংরক্ষণ করে না।" data-en="Note: This app does NOT save your TIN.">Note: This app does NOT save your TIN.</p>
+<button class="btn" style="background:#0f5132" onclick="window.open('https://secure.incometax.gov.bd','_blank')" data-bn="অফিসিয়াল ই-টিআইএন সাইটে যাচাই করুন ↗" data-en="Verify on Official e-TIN Site ↗">Verify on Official e-TIN Site ↗</button>
+<button class="btn" style="background:#fff;color:#0f5132;border:2px solid #0f5132" onclick="window.open('https://etaxnbr.gov.bd','_blank')" data-bn="অফিসিয়াল ই-রিটার্নে যান ↗" data-en="Go to Official e-Return ↗">Go to Official e-Return ↗</button>
+</div>
+<div class="card">
+<h3 data-bn="গুরুত্বপূর্ণ সরকারি লিংক" data-en="Important Government Links">Important Government Links</h3>
+<p class="small" data-bn="সব অফিসিয়াল সাইট এক জায়গায়।" data-en="All official sites in one place.">All official sites in one place.</p>
+<div class="tax-govt">
+<a href="https://www.nbr.gov.bd" target="_blank" rel="noopener">🏛️<b data-bn="জাতীয় রাজস্ব বোর্ড" data-en="National Board of Revenue">National Board of Revenue</b><small>nbr.gov.bd</small></a>
+<a href="https://etaxnbr.gov.bd" target="_blank" rel="noopener">🧾<b data-bn="ই-রিটার্ন" data-en="e-Return">e-Return</b><small>etaxnbr.gov.bd</small></a>
+<a href="https://secure.incometax.gov.bd" target="_blank" rel="noopener">🪪<b data-bn="ই-টিআইএন" data-en="e-TIN">e-TIN</b><small>secure.incometax.gov.bd</small></a>
+<a href="https://www.bb.org.bd" target="_blank" rel="noopener">🏦<b data-bn="বাংলাদেশ ব্যাংক" data-en="Bangladesh Bank">Bangladesh Bank</b><small>bb.org.bd</small></a>
+<a href="https://www.sonalibank.com.bd" target="_blank" rel="noopener">💳<b data-bn="সোনালী ব্যাংক" data-en="Sonali Bank">Sonali Bank</b><small>sonalibank.com.bd</small></a>
+<a href="https://www.nationalid.gov.bd" target="_blank" rel="noopener">🆔<b data-bn="জাতীয় পরিচয়পত্র" data-en="National ID">National ID</b><small>nationalid.gov.bd</small></a>
+<a href="https://www.passport.gov.bd" target="_blank" rel="noopener">🛂<b data-bn="পাসপোর্ট" data-en="Passport">Passport</b><small>passport.gov.bd</small></a>
+<a href="https://www.land.gov.bd" target="_blank" rel="noopener">🌾<b data-bn="ভূমি সেবা" data-en="Land Service">Land Service</b><small>land.gov.bd</small></a>
+</div>
+<p class="small" data-bn="সতর্কতা: এই লিংকগুলো সরকারি অফিসিয়াল সাইট। এই অ্যাপ কোনো সরকারি অ্যাপ নয়।" data-en="Warning: These links are government official sites. This app is not a government app.">Warning: These links are government official sites. This app is not a government app.</p>
+</div>
+<div class="card" style="background:#fff7ed;border:1.5px solid #fdba74"><b style="font-size:12px" data-bn="সতর্কবার্তা - অবশ্যই পড়ুন" data-en="Warning - Must Read">Warning - Must Read</b><p style="font-size:11px;line-height:1.6;margin-top:6px" data-bn="এটি জাতীয় রাজস্ব বোর্ড বা কোনো সরকারি প্রতিষ্ঠানের অফিসিয়াল অ্যাপ নয়। এটি শুধু আনুমানিক হিসাবের জন্য তৈরি সহায়ক অ্যাপ। হিসাব নির্বাচিত আয়বর্ষের জাতীয় রাজস্ব বোর্ডের প্রকাশ্য নিয়ম অনুযায়ী করা হয়েছে। প্রকৃত রিটার্ন জমা দেওয়ার আগে অবশ্যই nbr.gov.bd বা একজন কর আইনজীবীর সঙ্গে মিলিয়ে নেবেন। ২০২৬-২৭ সালের হিসাব প্রস্তাবিত নিয়ম অনুযায়ী। টিআইএন ও ছবি সংরক্ষণ হবে না।" data-en="This is NOT an official app of NBR or any government institution. This is only an assistant app for approximate calculation. Calculation follows public rules of selected income year. Before filing real return, please verify with nbr.gov.bd or a tax lawyer. 2026-27 calculation is based on proposed rules. TIN and Photo will NOT be saved.">This is NOT an official app of NBR or any government institution. This is only an assistant app for approximate calculation. Calculation follows public rules of selected income year. Before filing real return, please verify with nbr.gov.bd or a tax lawyer. 2026-27 calculation is based on proposed rules. TIN and Photo will NOT be saved.</p></div>
+</div>
 
 <!-- ZAKAT -->
 <div id="zakat" class="panel"><div class="card"><h3>🤲 <span data-bn="যাকাত ক্যালকুলেটর" data-en="Zakat Calculator">Zakat Calculator</span></h3><small data-bn="রূপার নিসাব ৬১২.৩৬ গ্রাম" data-en="Silver Nisab 612.36g">Silver Nisab 612.36g</small>
@@ -131,7 +229,7 @@ label{font-size:12px;font-weight:700;color:#333;display:block;margin-top:11px}in
 <div style="display:flex;gap:8px;margin-top:10px"><button class="btn btn-tasbih" style="flex:1" onclick="resetTasbih()">🔄 Reset</button><button class="btn" style="flex:1;background:#666" onclick="vibrateTest()">📳 Vibrate</button></div>
 <div id="tasbih_history" class="result">আজ মোট: 0 বার</div><button class="btn btn-print" onclick="printTab('tasbih')">🖨️ <span data-bn="প্রিন্ট - তাসবিহ" data-en="Print - Tasbih">Print - Tasbih</span></button></div></div>
 
-<!-- DONATE - EKSATHE - KICHU CHANGE KORA HOY NAI -->
+<!-- DONATE -->
 <div id="donate" class="panel"><div class="card"><h3>❤️ <span data-bn="ভালো কাজের জন্য দান" data-en="Donation for Good Purpose">Donation for Good Purpose</span></h3><small>Education & Charity by Dr. Sumaiya Mohammad</small>
 <p style="font-size:12px;margin:8px 0;line-height:1.5" data-bn="এটা সাধারণ দান (সদকা), যাকাত নয়।" data-en="This is General Donation (Sadaqah), NOT Zakat.">This is General Donation (Sadaqah), NOT Zakat.</p>
 <div class="bkash-card">🌸 bKash Donation BD<br><a href="tel:01841701642">01841701642</a><br><span style="font-size:11px">Send Money • Ref: Good Cause</span></div>
@@ -195,16 +293,114 @@ label{font-size:12px;font-weight:700;color:#333;display:block;margin-top:11px}in
 
 <script>
 let curLang=localStorage.getItem('appLang')||'bn';let curTab='tax';let curCat='life';
-function setLang(l){curLang=l;localStorage.setItem('appLang',l);document.getElementById('btnBN').classList.toggle('active',l==='bn');document.getElementById('btnEN').classList.toggle('active',l==='en');document.querySelectorAll('[data-bn][data-en]').forEach(el=>{el.innerText=l==='bn'?el.getAttribute('data-bn'):el.getAttribute('data-en')});updateCommonPrint();calcJomi();calcGoldConvert();updateGoldAI();if(document.getElementById('zikr_type'))resetTasbih();}
+function setLang(l){curLang=l;localStorage.setItem('appLang',l);document.getElementById('btnBN').classList.toggle('active',l==='bn');document.getElementById('btnEN').classList.toggle('active',l==='en');document.querySelectorAll('[data-bn][data-en]').forEach(el=>{el.innerText=l==='bn'?el.getAttribute('data-bn'):el.getAttribute('data-en')});updateCommonPrint();calcJomi();calcGoldConvert();updateGoldAI();if(document.getElementById('zikr_type'))resetTasbih();taxRefreshUI();calcTax();}
 function updateCommonPrint(){document.getElementById('commonPrintLabel').innerText='🖨️ '+curTab.toUpperCase()+' - Print';}
 function showCategory(cat){curCat=cat;document.getElementById('catIslamic').classList.toggle('activeIslamic',cat==='islamic');document.getElementById('catLife').classList.toggle('activeLife',cat==='life');document.getElementById('tabsIslamic').classList.toggle('show',cat==='islamic');document.getElementById('tabsLife').classList.toggle('show',cat==='life');if(cat==='islamic')showTab(null,'zakat','islamic');else showTab(null,'tax','life');window.scrollTo({top:0,behavior:'smooth'})}
 function showTab(e,id,cat){if(cat)curCat=cat;curTab=id;document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');if(curCat==='islamic'){document.querySelectorAll('#tabsIslamic .tab').forEach(t=>t.classList.remove('activeIslamic'));if(e)e.currentTarget.classList.add('activeIslamic')}else{document.querySelectorAll('#tabsLife .tab').forEach(t=>t.classList.remove('activeLife'));if(e)e.currentTarget.classList.add('activeLife')}updateCommonPrint();window.scrollTo({top:0,behavior:'smooth'})}
 function showBiyeSub(which,btn){['budget','den','match'].forEach(x=>document.getElementById('biye_'+x).style.display='none');document.getElementById('biye_'+which).style.display='block';document.querySelectorAll('.subTabs button').forEach(b=>b.classList.remove('active'));btn.classList.add('active')}
 function fmt(n){return Math.round(n).toLocaleString('en-IN')}
-function printTab(tabId){curTab=tabId;document.querySelectorAll('.panel').forEach(p=>p.classList.remove('printActive'));document.getElementById(tabId).classList.add('printActive');document.getElementById('printTitle').innerText=tabId.toUpperCase()+' - '+(curCat==='islamic'?'Islamic':'Life')+' - Youth Calculators 12in1';document.getElementById('printDate').innerText='Print Date: '+new Date().toLocaleString()+' | Youth - Calculators 12in1 | Developed by Dr. Sumaiya Mohammad, Bangladesh | Language: '+(curLang==='bn'?'Bangla':'English')+' | Tab: '+tabId;setTimeout(()=>window.print(),200)}
+function printTab(tabId){curTab=tabId;document.querySelectorAll('.panel').forEach(p=>p.classList.remove('printActive'));document.getElementById(tabId).classList.add('printActive');document.getElementById('printTitle').innerText=tabId.toUpperCase()+' - '+(curCat==='islamic'?'Islamic':'Life')+' - Hisaab - Calculators 12in1';document.getElementById('printDate').innerText='Print Date: '+new Date().toLocaleString()+' | Hisaab - Calculators 12in1 | Developed by Dr. Sumaiya Mohammad, Bangladesh | Language: '+(curLang==='bn'?'Bangla':'English')+' | Tab: '+tabId;setTimeout(()=>window.print(),200)}
 function printCurrent(){printTab(curTab)}
 function shareApp(){let txt=curLang==='bn'?'🌟 Hisaab - Calculators 12in1 - ইসলামিক 5in1 + লাইফ 7in1 - Developed by Dr. Sumaiya Mohammad, Bangladesh':'🌟 Hisaab - Calculators 12in1 - Islamic 5in1 + Life 7in1 - Developed by Dr. Sumaiya Mohammad, Bangladesh';window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank')}
-function calcTax(){let g=+document.getElementById('t_inc').value||0;let f=+document.getElementById('t_cat').value;let s=document.getElementById('t_sal').checked;let tb=s?g-Math.min(g/3,500000):g;let rem=Math.max(0,tb-f);let slabs=[[300000,0.10],[400000,0.15],[500000,0.20],[2000000,0.25],[Infinity,0.30]];let tax=0,tmp=rem;for(let[lim,r] of slabs){if(tmp<=0)break;let tk=Math.min(tmp,lim);tax+=tk*r;tmp-=tk;}if(tb>f&&tax>0&&tax<5000)tax=5000;document.getElementById('t_res').innerHTML=curLang=='bn'?`<b>বাৎসরিক ট্যাক্স: ৳${Math.round(tax).toLocaleString()}</b><br>মাসিক: ৳${Math.round(tax/12).toLocaleString()}`:`<b>Yearly Tax: ৳${Math.round(tax).toLocaleString()}</b><br>Monthly: ৳${Math.round(tax/12).toLocaleString()}`;}
+const TAX_YEAR_DATA={
+"2023-24":{labelBn:"২০২৩-২৪",labelEn:"2023-24",assess:"2024-25",limits:{general:350000,female:400000,senior:400000,third:475000,disabled:475000,freedom:500000},charCap:450000,minTax:{dhaka:5000,otherCity:4000,outside:3000},slabs:[[100000,0.05],[300000,0.10],[400000,0.15],[500000,0.20],[Infinity,0.25]]},
+"2024-25":{labelBn:"২০২৪-২৫",labelEn:"2024-25",assess:"2025-26",limits:{general:350000,female:400000,senior:400000,third:475000,disabled:475000,freedom:500000},charCap:450000,minTax:{dhaka:5000,otherCity:4000,outside:3000},slabs:[[100000,0.05],[300000,0.10],[400000,0.15],[500000,0.20],[Infinity,0.25]]},
+"2025-26":{labelBn:"২০২৫-২৬",labelEn:"2025-26",assess:"2026-27",limits:{general:375000,female:425000,senior:425000,third:475000,disabled:500000,freedom:500000},charCap:450000,minTax:{dhaka:5000,otherCity:4000,outside:3000},slabs:[[100000,0.05],[300000,0.10],[400000,0.15],[500000,0.20],[Infinity,0.25]]},
+"2026-27":{labelBn:"২০২৬-২৭",labelEn:"2026-27",assess:"2027-28",limits:{general:375000,female:425000,senior:425000,third:475000,disabled:500000,freedom:500000},charCap:450000,minTax:{dhaka:5000,otherCity:4000,outside:3000},slabs:[[100000,0.05],[300000,0.10],[400000,0.15],[500000,0.20],[Infinity,0.25]]}
+};
+let taxYear='2025-26', taxCat='general', taxLoc='dhaka', taxDep=0;
+let taxCatNames={general:{bn:"সাধারণ করদাতা",en:"General Taxpayer"},female:{bn:"মহিলা করদাতা",en:"Female Taxpayer"},senior:{bn:"জ্যেষ্ঠ নাগরিক (৬৫+)",en:"Senior Citizen (65+)"},third:{bn:"তৃতীয় লিঙ্গ",en:"Third Gender"},disabled:{bn:"প্রতিবন্ধী",en:"Person with Disability"},freedom:{bn:"মুক্তিযোদ্ধা",en:"Freedom Fighter"}};
+function taxGetYear(){return TAX_YEAR_DATA[taxYear];}
+function taxGetLimit(){return taxGetYear().limits[taxCat];}
+function taxGetMin(){return taxGetYear().minTax[taxLoc];}
+function taxFmt(n){return curLang==='bn'?Math.round(n).toLocaleString('bn-BD'):Math.round(n).toLocaleString('en-US');}
+function taxRefreshUI(){
+let y=taxGetYear();
+let topEl=document.getElementById('taxTopYear'); if(topEl) topEl.innerText=(curLang==='bn'?y.labelBn:y.labelEn)+' • AY '+(curLang==='bn'?'২০'+y.assess.slice(2):y.assess);
+let info=document.getElementById('taxYearInfo'); if(info) info.innerText=curLang==='bn'?`${y.labelBn} সালে সাধারণ করমুক্ত সীমা ${taxFmt(y.limits.general)} টাকা।`:`In ${y.labelEn}, general tax-free limit is ${taxFmt(y.limits.general)} Taka.`;
+document.querySelectorAll('#taxYearPill div').forEach(d=>d.classList.toggle('active',d.getAttribute('data-year')===taxYear));
+document.querySelectorAll('.tax-cat-item').forEach(it=>{let k=it.getAttribute('data-cat');let lim=y.limits[k];let s=it.querySelector('.tax-cat-limit');if(s)s.innerText=curLang==='bn'?`করমুক্ত: ${taxFmt(lim)} টাকা`:`Tax Free: ${taxFmt(lim)} Taka`;it.classList.toggle('active',k===taxCat);});
+document.querySelectorAll('#taxLocList div').forEach(it=>{let k=it.getAttribute('data-loc');let v=y.minTax[k];let s=it.querySelector('.tax-loc-min');if(s)s.innerText=taxFmt(v);it.classList.toggle('active',k===taxLoc);});
+let minEl=document.getElementById('taxMinShow'); if(minEl) minEl.innerText=curLang==='bn'?`প্রযোজ্য ন্যূনতম কর: ${taxFmt(taxGetMin())} টাকা`:`Applicable Minimum Tax: ${taxFmt(taxGetMin())} Taka`;
+let depEl=document.getElementById('taxDepCount'); if(depEl) depEl.innerText=curLang==='bn'?taxDep.toLocaleString('bn-BD'):taxDep;
+let sc=document.getElementById('t_statCat'); if(sc) sc.innerText=curLang==='bn'?taxCatNames[taxCat].bn:taxCatNames[taxCat].en;
+let sl=document.getElementById('t_statCatLimit'); if(sl) sl.innerText=taxFmt(taxGetLimit());
+}
+function taxSetYear(el,y){taxYear=y;taxRefreshUI();calcTax();}
+function taxSetCat(el,c){taxCat=c;taxRefreshUI();calcTax();}
+function taxSetLoc(el,l){taxLoc=l;taxRefreshUI();calcTax();}
+function taxChangeDep(d){taxDep=Math.max(0,Math.min(10,taxDep+d));taxRefreshUI();calcTax();}
+function calcTax(){
+let y=taxGetYear();
+let monthly=+document.getElementById('t_monthly').value||0;
+let bonus=+document.getElementById('t_bonus').value||0;
+let other=+document.getElementById('t_other').value||0;
+let invest=+document.getElementById('t_invest').value||0;
+let totalIncome=monthly*12+bonus+other;
+let char=Math.min(totalIncome/3,y.charCap);
+let effLimit=taxGetLimit()+taxDep*50000;
+let taxable=Math.max(0,totalIncome-char);
+let tax=0,baki=Math.max(0,taxable-effLimit),steps="";
+for(let s of y.slabs){if(baki<=0)break;let amt=Math.min(baki,s[0]);let t=amt*s[1];tax+=t;baki-=amt;if(amt>0)steps+=`${taxFmt(amt)} - ${(s[1]*100).toFixed(0)}% = ৳${taxFmt(t)}<br>`;}
+let rebate=Math.min(invest*0.15,100000,tax);
+let finalTax=Math.max(0,tax-rebate);
+if(taxable>effLimit&&finalTax<taxGetMin())finalTax=taxGetMin();
+if(taxable<=effLimit)finalTax=0;
+document.getElementById('t_dueHero').innerText='৳ '+taxFmt(finalTax);
+document.getElementById('t_heroSub').innerText=curLang==='bn'?`প্রতি মাসে ৳ ${taxFmt(finalTax/12)} • হার ${taxable>0?(finalTax/taxable*100).toFixed(1):0}% • ${y.labelBn}`:`Per Month ৳ ${taxFmt(finalTax/12)} • Rate ${taxable>0?(finalTax/taxable*100).toFixed(1):0}% • ${y.labelEn}`;
+document.getElementById('t_statTaxable').innerText=taxFmt(taxable);
+document.getElementById('t_statRebate').innerText=taxFmt(rebate);
+document.getElementById('t_res').innerHTML=curLang=='bn'?`<b>বাৎসরিক ট্যাক্স (${y.labelBn}): ৳${taxFmt(finalTax)}</b><br>মাসিক: ৳${taxFmt(finalTax/12)}<br>করযোগ্য আয়: ৳${taxFmt(taxable)} • করমুক্ত সীমা: ৳${taxFmt(effLimit)}<br>রিবেট: ৳${taxFmt(rebate)} • বিনিয়োগ: ৳${taxFmt(invest)}`:`<b>Yearly Tax (${y.labelEn}): ৳${taxFmt(finalTax)}</b><br>Monthly: ৳${taxFmt(finalTax/12)}<br>Taxable: ৳${taxFmt(taxable)} • Tax Free: ৳${taxFmt(effLimit)}<br>Rebate: ৳${taxFmt(rebate)} • Investment: ৳${taxFmt(invest)}`;
+document.getElementById('t_slab').innerHTML=curLang=='bn'?`<b>কর ধাপ (${y.labelBn}):</b><br>${steps||'করমুক্ত সীমার নিচে - কর ০'}`:`<b>Tax Slab (${y.labelEn}):</b><br>${steps||'Below tax-free limit - Tax 0'}`;
+return {totalIncome,taxable,tax,finalTax,rebate,effLimit,y};
+}
+function taxCheckTIN(){
+let tin=document.getElementById('taxTinInput').value.trim();
+let box=document.getElementById('taxTinResult');box.style.display='block';
+if(!tin){box.className='tax-tin-result bad';box.innerHTML=curLang==='bn'?"❌ টিআইএন নম্বর লিখুন।":"❌ Please enter TIN number.";return;}
+if(tin.length!==12){box.className='tax-tin-result bad';box.innerHTML=curLang==='bn'?`❌ টিআইএন ১২ সংখ্যার হতে হবে। আপনি দিয়েছেন ${tin.length} সংখ্যা।`:`❌ TIN must be 12 digits. You entered ${tin.length} digits.`;return;}
+if(/^0+$/.test(tin)){box.className='tax-tin-result bad';box.innerHTML=curLang==='bn'?"❌ এই টিআইএন সঠিক নয়।":"❌ This TIN is not valid.";return;}
+let first=tin.charAt(0);let type=first==='1'?(curLang==='bn'?"ব্যক্তি করদাতা হতে পারে":"May be Individual Taxpayer"):first==='2'?(curLang==='bn'?"কোম্পানি / প্রতিষ্ঠান হতে পারে":"May be Company / Organization"):(curLang==='bn'?"সাধারণ টিআইএন":"General TIN");
+box.className='tax-tin-result ok';box.innerHTML=curLang==='bn'?`✅ ফরম্যাট সঠিক মনে হচ্ছে।<br><b>টিআইএন:</b> ${tin}<br><b>ধরন:</b> ${type}`:`✅ Format looks correct.<br><b>TIN:</b> ${tin}<br><b>Type:</b> ${type}`;
+}
+function taxClearTIN(){document.getElementById('taxTinInput').value="";let b=document.getElementById('taxTinResult');b.style.display='none';b.innerHTML="";}
+function taxAskChip(el){let q=curLang==='bn'?el.getAttribute('data-bn'):el.getAttribute('data-en');document.getElementById('taxAiInput').value=q;taxAskAI();}
+function taxAskAI(){
+let q=document.getElementById('taxAiInput').value.trim();if(!q)q=curLang==='bn'?"কর কীভাবে কমাবো?":"How to reduce tax?";
+let low=q.toLowerCase();let data=calcTax();let y=data.y;let ans="";
+let numMatch=q.match(/(\d+)\s*k/i);let salary=numMatch?parseInt(numMatch[1])*1000:null;let fullNum=q.match(/(\d{4,7})/);if(fullNum&&!salary)salary=parseInt(fullNum[1]);
+let isBn=/[\u0980-\u09FF]/.test(q)||curLang==='bn';
+if(low.includes('বেতন')||low.includes('salary')||salary){
+let m=salary||(+document.getElementById('t_monthly').value||0);let yearly=m*12+(+document.getElementById('t_bonus').value||0);let taxable=Math.max(0,yearly-Math.min(yearly/3,y.charCap));let baki=Math.max(0,taxable-data.effLimit);let t=0;for(let s of y.slabs){if(baki<=0)break;let amt=Math.min(baki,s[0]);t+=amt*s[1];baki-=amt;}if(taxable<=data.effLimit)t=0;else if(t<taxGetMin())t=taxGetMin();
+ans=isBn?`আপনার মাসিক বেতন ${m.toLocaleString('bn-BD')} টাকা হলে (${y.labelBn}):\nবছরে মোট আয়: ${yearly.toLocaleString('bn-BD')} টাকা\nকরযোগ্য আয়: ${Math.round(taxable).toLocaleString('bn-BD')} টাকা\nকরমুক্ত সীমা: ${data.effLimit.toLocaleString('bn-BD')} টাকা\n\nআপনার কর: ${Math.round(t).toLocaleString('bn-BD')} টাকা (মাসে ${Math.round(t/12).toLocaleString('bn-BD')} টাকা)`:`Your monthly salary ${m.toLocaleString('en-US')} Taka (${y.labelEn}):\nYearly: ${yearly.toLocaleString('en-US')} Taka\nTaxable: ${Math.round(taxable).toLocaleString('en-US')} Taka\nTax Free: ${data.effLimit.toLocaleString('en-US')} Taka\n\nYour Tax: ${Math.round(t).toLocaleString('en-US')} Taka (Monthly ${Math.round(t/12).toLocaleString('en-US')} Taka)`;
+}else if(low.includes('মহিলা')||low.includes('female')){
+ans=isBn?`${y.labelBn} সালে মহিলাদের করমুক্ত সীমা ${y.limits.female.toLocaleString('bn-BD')} টাকা।\nসাধারণ ${y.limits.general.toLocaleString('bn-BD')} টাকা।`:`In ${y.labelEn}, female limit ${y.limits.female.toLocaleString('en-US')} Taka. General ${y.limits.general.toLocaleString('en-US')} Taka.`;
+}else if(low.includes('কমাবো')||low.includes('বাঁচান')||low.includes('reduce')||low.includes('save')){
+let save=Math.min(50000*0.15,data.finalTax);
+ans=isBn?`আপনার বর্তমান কর (${y.labelBn}): ${Math.round(data.finalTax).toLocaleString('bn-BD')} টাকা\n\nপরামর্শ:\n১. ডিপিএস / সঞ্চয়পত্রে ৫০,০০০ টাকা বিনিয়োগ করুন - ${Math.round(save).toLocaleString('bn-BD')} টাকা কর কমবে।\n২. প্রতিবন্ধী সন্তান থাকলে প্রতি জনের জন্য +৫০,০০০ টাকা ছাড় পাবেন।`:`Your current tax (${y.labelEn}): ${Math.round(data.finalTax).toLocaleString('en-US')} Taka\n\nAdvice:\n1. Invest 50,000 Taka in DPS / Sanchaypatra - Tax will reduce by ${Math.round(save).toLocaleString('en-US')} Taka.\n2. Disabled child: +50,000 Taka per child.`;
+}else if(low.includes('সীমা')||low.includes('limit')||low.includes('free')){
+ans=isBn?`${y.labelBn} করমুক্ত সীমা:\n- সাধারণ: ${y.limits.general.toLocaleString('bn-BD')} টাকা\n- মহিলা / ৬৫+: ${y.limits.female.toLocaleString('bn-BD')} টাকা\n- তৃতীয় লিঙ্গ: ${y.limits.third.toLocaleString('bn-BD')} টাকা\n- প্রতিবন্ধী: ${y.limits.disabled.toLocaleString('bn-BD')} টাকা\n- মুক্তিযোদ্ধা: ${y.limits.freedom.toLocaleString('bn-BD')} টাকা`:`${y.labelEn} Limit:\n- General: ${y.limits.general.toLocaleString('en-US')}\n- Female / 65+: ${y.limits.female.toLocaleString('en-US')}\n- Third: ${y.limits.third.toLocaleString('en-US')}\n- Disabled: ${y.limits.disabled.toLocaleString('en-US')}\n- Freedom: ${y.limits.freedom.toLocaleString('en-US')}`;
+}else if(low.includes('স্ল্যাব')||low.includes('slab')){
+let st=y.slabs.map(s=>`- ${s[0]===Infinity?'বাকি সব':'পরের '+taxFmt(s[0])} : ${(s[1]*100).toFixed(0)}%`).join('\n');ans=isBn?`${y.labelBn} স্ল্যাব:\n${st}`:`${y.labelEn} Slab:\n${st}`;
+}else{ans=isBn?`আপনার হিসাব (${y.labelBn}):\nকরযোগ্য আয়: ${Math.round(data.taxable).toLocaleString('bn-BD')} টাকা\nকর: ${Math.round(data.finalTax).toLocaleString('bn-BD')} টাকা`:`Your calculation (${y.labelEn}):\nTaxable: ${Math.round(data.taxable).toLocaleString('en-US')} Taka\nTax: ${Math.round(data.finalTax).toLocaleString('en-US')} Taka`;}
+document.getElementById('taxAiChat').innerText=(isBn?"আপনি: ":"You: ")+q+"\n\n"+(isBn?"সহায়ক:\n":"Assistant:\n")+ans;
+document.getElementById('taxAiInput').value="";window.taxLastAI=ans;window.taxLastLang=isBn?'bn':'en';
+}
+let taxRecognition=null;
+function taxStartVoice(){
+let SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+if(!SR){document.getElementById('taxVoiceStatus').innerText=curLang==='bn'?"এই ব্রাউজারে কণ্ঠস্বর সমর্থন করে না। ক্রোমে খুলুন।":"Voice not supported. Open in Chrome.";return;}
+if(!taxRecognition){taxRecognition=new SR();taxRecognition.interimResults=false;taxRecognition.onresult=function(e){let text=e.results[0][0].transcript;document.getElementById('taxAiInput').value=text;document.getElementById('taxVoiceStatus').innerText=(curLang==='bn'?"শুনলাম: ":"Heard: ")+text;taxAskAI();setTimeout(()=>taxSpeakAI(),300);};taxRecognition.onerror=function(){document.getElementById('taxVoiceStatus').innerText=curLang==='bn'?"আবার বলুন, শুনতে পাইনি।":"Speak again.";}; }
+taxRecognition.lang=curLang==='bn'?'bn-BD':'en-US';document.getElementById('taxVoiceStatus').innerText=curLang==='bn'?"শুনছি... বলুন":"Listening...";try{taxRecognition.start();}catch(e){}
+}
+function taxSpeakAI(){let text=window.taxLastAI||document.getElementById('taxAiChat').innerText;if(!text)return;speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text);u.lang=(window.taxLastLang==='en'||curLang==='en')?'en-US':'bn-BD';u.rate=0.95;speechSynthesis.speak(u);}
+function taxStopSpeak(){speechSynthesis.cancel();}
+let taxCamURL=null;
+function taxOnPhoto(input){let file=input.files[0];if(!file)return;if(taxCamURL)URL.revokeObjectURL(taxCamURL);taxCamURL=URL.createObjectURL(file);let img=document.getElementById('taxCamPreview');img.src=taxCamURL;img.style.display='block';document.getElementById('taxCamResult').innerText=curLang==='bn'?"ছবি পেয়েছি! এখন ছবিতে বেতনের সংখ্যাটি দেখে নিচে লিখুন। এটি কোথাও সংরক্ষণ হবে না।":"Photo received! Enter salary seen in photo below. It will NOT be saved.";document.getElementById('taxCamActions').style.display='block';document.getElementById('taxCamSalary').value="";input.value="";}
+function taxApplyCamSalary(){let v=+document.getElementById('taxCamSalary').value||0;if(v<=0){alert(curLang==='bn'?'আগে বেতনের পরিমাণ লিখুন':'Enter salary first');return;}document.getElementById('t_monthly').value=v;calcTax();document.getElementById('taxCamResult').innerText=curLang==='bn'?"✅ "+v.toLocaleString('bn-BD')+" টাকা বেতন দিয়ে হিসাব হয়ে গেছে!":"✅ Calculated with "+v.toLocaleString('en-US')+" Taka!";taxDeletePhoto();}
+function taxDeletePhoto(){let img=document.getElementById('taxCamPreview');img.src="";img.style.display='none';if(taxCamURL){URL.revokeObjectURL(taxCamURL);taxCamURL=null;}document.getElementById('taxCamActions').style.display='none';}
+document.getElementById('taxAiInput').addEventListener('keypress',function(e){if(e.key==='Enter')taxAskAI();});
+document.getElementById('taxTinInput').addEventListener('keypress',function(e){if(e.key==='Enter')taxCheckTIN();});
 function getGoldPrice(){return +document.getElementById('goldPrice').value||12500}function getSilverPrice(){return +document.getElementById('silverPrice').value||1450}
 function savePrice(){localStorage.setItem('goldPrice',getGoldPrice());localStorage.setItem('silverPrice',getSilverPrice());document.getElementById('nisabShow').innerText='৳ '+Math.round(612.36*getSilverPrice()).toLocaleString()}
 function updateGoldCalc(){document.getElementById('z_gold').value=Math.round((+document.getElementById('z_gGr').value||0)*getGoldPrice())}
@@ -238,5 +434,5 @@ function syncGoldFromLocal(){updateGoldAI()}
 function calcGoldPrice(){let price22=+document.getElementById('g_price22').value||0,bori=+document.getElementById('g_myBori').value||0,carat=+document.getElementById('g_carat').value,mojuri=+document.getElementById('g_mojuri').value||0,vatP=+document.getElementById('g_vat').value||0,sub=price22*carat*bori+mojuri*bori,vat=sub*vatP/100;document.getElementById('g_priceRes').innerHTML=curLang==='bn'?`<b>স্বর্ণের মোট: ${fmt(sub+vat)} টাকা</b> (স্বর্ণ ${fmt(price22*carat*bori)} + মজুরি ${fmt(mojuri*bori)} + ভ্যাট ${fmt(vat)})`:`<b>Gold Total: ${fmt(sub+vat)} Tk</b> (Gold ${fmt(price22*carat*bori)} + Making ${fmt(mojuri*bori)} + VAT ${fmt(vat)})`}
 function calcBari(){let sq=+document.getElementById('br_sqft').value||0,floor=+document.getElementById('br_floor').value||1,rate=+document.getElementById('br_rate').value,total=sq*floor*rate;document.getElementById('br_res').innerHTML=curLang==='bn'?`<b>বাড়ির মোট: ${fmt(total)} টাকা</b><br>মোট স্কয়ার ফুট: ${fmt(sq*floor)} | রেট: ${fmt(rate)} টাকা/স্কয়ার ফুট | প্রতি তলা: ${fmt(total/floor)} টাকা`:`<b>Building Total: ${fmt(total)} Tk</b><br>Total Sqft: ${fmt(sq*floor)} | Rate: ${fmt(rate)} Tk/sqft | Per Floor: ${fmt(total/floor)} Tk`}
 function calcMaterial(){let sq=+document.getElementById('br_mSqft').value||0;let cementP=+document.getElementById('mat_cementP').value||580;let rodP=+document.getElementById('mat_rodP').value||95;let brickP=+document.getElementById('mat_brickP').value||13500;let sandP=+document.getElementById('mat_sandP').value||8500;let cement=Math.ceil(sq*0.4);let rod=Math.round(sq*4);let brick=Math.round(sq*5);let sandTruck=Math.ceil(sq/800);let cementCost=cement*cementP;let rodCost=rod*rodP;let brickCost=brick/1000*brickP;let sandCost=sandTruck*sandP;let total=cementCost+rodCost+brickCost+sandCost;document.getElementById('br_matRes').innerHTML=curLang==='bn'?`<b>${sq} স্কয়ার ফুট:</b><br>সিমেন্ট: ${fmt(cement)} বস্তা = ${fmt(cementCost)} টাকা<br>রড: ${fmt(rod)} কেজি = ${fmt(rodCost)} টাকা<br>ইট: ${fmt(brick)} পিস = ${fmt(brickCost)} টাকা<br>বালি: ${sandTruck} ট্রাক = ${fmt(sandCost)} টাকা<br><b>মোট মালামাল: ${fmt(total)} টাকা</b>`:`<b>${sq} Sqft:</b><br>Cement: ${fmt(cement)} Bag = ${fmt(cementCost)} Tk<br>Rod: ${fmt(rod)} Kg = ${fmt(rodCost)} Tk<br>Brick: ${fmt(brick)} Pcs = ${fmt(brickCost)} Tk<br>Sand: ${sandTruck} Truck = ${fmt(sandCost)} Tk<br><b>Total Material: ${fmt(total)} Tk</b>`;let ai=document.getElementById('bari_ai');ai.style.display='block';ai.innerHTML=curLang==='bn'?`<b>🤖 AI পরামর্শ:</b> মালামাল ${fmt(total)} টাকা + মিস্ত্রি ~${fmt(total*0.35)} টাকা + ফিনিশিং = মোট বাজেট ~<b>${fmt(total*1.6)} টাকা</b> ধরুন।`:`<b>🤖 AI Suggestion:</b> Material ${fmt(total)} Tk + Labour ~${fmt(total*0.35)} Tk + Finishing = Total Budget ~<b>${fmt(total*1.6)} Tk</b>.`}
-setLang(curLang);loadPrice();resetTasbih();calcJomi();calcGoldConvert();updateGoldAI();totalToday=+(localStorage.getItem('tasbih_total_v7')||0);
+setLang(curLang);loadPrice();resetTasbih();calcJomi();calcGoldConvert();updateGoldAI();totalToday=+(localStorage.getItem('tasbih_total_v7')||0);taxRefreshUI();calcTax();
 </script></body></html>
