@@ -2,6 +2,12 @@
 <html lang="bn"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Hisaab - Calculators 12in1 - Dr. Sumaiya Mohammad</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#006A4E">
+<link rel="apple-touch-icon" href="/icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Hisaab">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,Arial;max-width:480px;margin:auto;background:#eef2f0;padding-bottom:80px}
@@ -53,7 +59,7 @@ body.dark{background:#0f172a!important}body.dark .card,body.dark .tabs,body.dark
 <div id="splash"><div class="splashLogo">🌟</div><h1>Hisaab - Calculators 12in1</h1><p>Islamic 5in1 + Life 7in1<br>Developed by Dr. Sumaiya Mohammad, Bangladesh 🇧🇩</p></div>
 <script>setTimeout(function(){var s=document.getElementById('splash');if(s){s.style.display='none';}},2000);</script>
 <div class="header"><h1>🌟 Hisaab - Calculators 12in1</h1><p data-bn="ইসলামিক 5in1 + লাইফ 7in1 • Developed by Dr. Sumaiya Mohammad, Bangladesh" data-en="Islamic 5in1 + Life 7in1 • Developed by Dr. Sumaiya Mohammad, Bangladesh">Islamic 5in1 + Life 7in1 • Developed by Dr. Sumaiya Mohammad, Bangladesh</p>
-<div class="topTools"><button class="toolBtn active" id="btnBN" onclick="setLang('bn')">🇧🇩 বাংলা</button><button class="toolBtn" id="btnEN" onclick="setLang('en')">🇬🇧 English</button><button class="toolBtn" onclick="toggleDark()">🌙 Dark</button><button class="toolBtn" onclick="shareApp()">📱 <span data-bn="শেয়ার" data-en="Share">Share</span></button></div></div>
+<div class="topTools"><button class="toolBtn active" id="btnBN" onclick="setLang('bn')">🇧🇩 বাংলা</button><button class="toolBtn" id="btnEN" onclick="setLang('en')">🇬🇧 English</button><button class="toolBtn" onclick="toggleDark()">🌙 Dark</button><button class="toolBtn" onclick="shareApp()">📱 <span data-bn="শেয়ার" data-en="Share">Share</span></button><button class="toolBtn" id="installBtn" onclick="installPWA()" style="display:none">⬇️ Install App</button></div></div>
 <div class="printHeader"><h2>Hisaab - Calculators 12in1</h2><p>Developed by Dr. Sumaiya Mohammad, Bangladesh</p><p id="printDate"></p><h3 id="printTitle"></h3></div>
 <div class="dailyTip" id="dailyTipBox">💡 Loading Tip...</div>
 <div class="catBar"><button class="catBtn" id="catIslamic" onclick="showCategory('islamic')">🕌 <span data-bn="ইসলামিক 5in1" data-en="Islamic 5in1">Islamic 5in1</span></button><button class="catBtn activeLife" id="catLife" onclick="showCategory('life')">🏡 <span data-bn="লাইফ 7in1" data-en="Life 7in1">Life 7in1</span></button></div>
@@ -172,7 +178,6 @@ body.dark{background:#0f172a!important}body.dark .card,body.dark .tabs,body.dark
 <p style="font-size:12px;margin:8px 0;line-height:1.5">এটা সাধারণ দান (সদকা), যাকাত নয়।</p>
 <div class="bkash-card">🌸 bKash Donation BD<br><a href="tel:01841701642">01841701642</a><br><span style="font-size:11px">Send Money • Ref: Good Cause</span></div>
 <button class="btn btn-donate" onclick="window.location.href='tel:01841701642'">bKash: 01841701642</button></div></div>
-</script></body></html>
 <div id="jomi" class="panel"><button class="backBtn" onclick="showCategory('life')">← ফিরে যান</button><div class="card"><h3>🏡 জমি কনভার্টার</h3><label>জমির পরিমাণ (শতাংশ)</label><input type="number" id="j_dec" value="10" oninput="calcJomi()"><div class="result" id="j_res"></div><label>দৈর্ঘ্য (ফুট)</label><input type="number" id="j_len" value="60"><label>প্রস্থ (ফুট)</label><input type="number" id="j_wid" value="40"><button class="btn btn-teal" onclick="calcJomiPlot()">প্লট → শতাংশ বের করুন</button><div id="j_plot" class="result"></div></div><div class="card"><h3>💰 জমির দাম + সরকারি ফি</h3><label>মোট শতাংশ</label><input type="number" id="j_totalDec" value="10"><label>দাম প্রতি শতাংশ (টাকা)</label><input type="number" id="j_price" value="800000"><button class="btn btn-teal" onclick="calcJomiPrice()">মোট দাম + ফি হিসাব</button><div id="j_priceRes" class="result"></div><button class="btn btn-print" onclick="printTab('jomi')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
 <div id="biye" class="panel"><button class="backBtn" onclick="showCategory('life')">← ফিরে যান</button><div class="subTabs"><button class="active" onclick="showBiyeSub('budget',this)">💍 বাজেট</button><button onclick="showBiyeSub('den',this)">🕌 দেনমোহর</button><button onclick="showBiyeSub('match',this)">❤️ ম্যাচমেকিং</button></div>
 <div id="biye_budget"><div class="card"><h3>💍 বিয়ে বাজেট - সম্পূর্ণ খরচ</h3>
@@ -227,6 +232,10 @@ body.dark{background:#0f172a!important}body.dark .card,body.dark .tabs,body.dark
 <div id="ratingPopup"><div class="box"><div style="font-size:44px">⭐⭐⭐⭐⭐</div><h3>অ্যাপটি ভালো লেগেছে?</h3><p style="font-size:13px;margin:8px 0">৫ স্টার দিলে আরও নতুন ক্যালকুলেটর আসবে!</p><button class="btn btn-tax" onclick="rateApp()">⭐ 5 Star</button><button class="btn" style="background:#eee;color:#333" onclick="closeRating()">পরে দিবো</button></div></div>
 <script>
 let curLang=localStorage.getItem('appLang')||'bn',curTab='tax',curCat='life';
+let deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;var b=document.getElementById('installBtn');if(b)b.style.display='inline-block';});
+function installPWA(){if(deferredPrompt){deferredPrompt.prompt();deferredPrompt.userChoice.then(function(){deferredPrompt=null;document.getElementById('installBtn').style.display='none';});}else{alert(curLang==='bn'?'Chrome → ৩ ডট → Add to Home Screen চাপুন':'Chrome → 3 dots → Add to Home Screen');}}
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
 function setLang(l){curLang=l;localStorage.setItem('appLang',l);try{document.getElementById('btnBN').classList.toggle('active',l==='bn');document.getElementById('btnEN').classList.toggle('active',l==='en');}catch(e){}document.querySelectorAll('[data-bn][data-en]').forEach(function(el){el.innerText=l==='bn'?el.getAttribute('data-bn'):el.getAttribute('data-en')});updateCommonPrint();calcJomi();calcGoldConvert();updateGoldAI();if(document.getElementById('zikr_type'))resetTasbih();taxRefreshUI();calcTax();buildMatchFeatures();}
 function updateCommonPrint(){try{document.getElementById('commonPrintLabel').innerText='🖨️ '+curTab.toUpperCase()+' - Print';}catch(e){}}
 function showCategory(cat){curCat=cat;try{document.getElementById('catIslamic').classList.toggle('activeIslamic',cat==='islamic');}catch(e){}try{document.getElementById('catLife').classList.toggle('activeLife',cat==='life');}catch(e){}try{document.getElementById('tabsIslamic').classList.toggle('show',cat==='islamic');}catch(e){}try{document.getElementById('tabsLife').classList.toggle('show',cat==='life');}catch(e){}if(cat==='islamic'){openTabDirect('zakat');}else{openTabDirect('tax');}window.scrollTo({top:0,behavior:'smooth'});}
