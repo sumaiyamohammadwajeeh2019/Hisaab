@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="bn"><head><meta charset="UTF-8">
+<html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Hisaab - Calculators 12in1 - Dr. Sumaiya Mohammad</title>
 <link rel="manifest" href="/manifest.json">
@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Hisaab">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2371169000926827" crossorigin="anonymous"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,Arial;max-width:480px;margin:auto;background:#eef2f0;padding-bottom:80px}
 .header{background:linear-gradient(135deg,#0d3b2e,#006A4E,#00a97a);color:#fff;padding:16px;text-align:center;border-radius:0 0 24px 24px;position:sticky;top:0;z-index:100}
@@ -59,7 +59,7 @@ body.dark{background:#0f172a!important}body.dark .card,body.dark .tabs,body.dark
 <div id="splash"><div class="splashLogo">🌟</div><h1>Hisaab - Calculators 12in1</h1><p>Islamic 5in1 + Life 7in1<br>Developed by Dr. Sumaiya Mohammad, Bangladesh 🇧🇩</p></div>
 <script>setTimeout(function(){var s=document.getElementById('splash');if(s){s.style.display='none';}},2000);</script>
 <div class="header"><h1>🌟 Hisaab - Calculators 12in1</h1><p data-bn="ইসলামিক 5in1 + লাইফ 7in1 • Developed by Dr. Sumaiya Mohammad, Bangladesh" data-en="Islamic 5in1 + Life 7in1 • Developed by Dr. Sumaiya Mohammad, Bangladesh">Islamic 5in1 + Life 7in1 • Developed by Dr. Sumaiya Mohammad, Bangladesh</p>
-<div class="topTools"><button class="toolBtn active" id="btnBN" onclick="setLang('bn')">🇧🇩 বাংলা</button><button class="toolBtn" id="btnEN" onclick="setLang('en')">🇬🇧 English</button><button class="toolBtn" onclick="toggleDark()">🌙 Dark</button><button class="toolBtn" onclick="shareApp()">📱 <span data-bn="শেয়ার" data-en="Share">Share</span></button><button class="toolBtn" id="installBtn" onclick="installPWA()" style="display:none">⬇️ Install App</button></div></div>
+<div class="topTools"><button class="toolBtn" id="btnBN" onclick="setLang('bn')">🇧🇩 বাংলা</button><button class="toolBtn active" id="btnEN" onclick="setLang('en')">🇬🇧 English</button><button class="toolBtn" onclick="toggleDark()">🌙 Dark</button><button class="toolBtn" onclick="shareApp()">📱 <span data-bn="শেয়ার" data-en="Share">Share</span></button><button class="toolBtn" id="installBtn" onclick="installPWA()" style="display:none">⬇️ Install App</button></div></div>
 <div class="printHeader"><h2>Hisaab - Calculators 12in1</h2><p>Developed by Dr. Sumaiya Mohammad, Bangladesh</p><p id="printDate"></p><h3 id="printTitle"></h3></div>
 <div class="dailyTip" id="dailyTipBox">💡 Loading Tip...</div>
 <div class="catBar"><button class="catBtn" id="catIslamic" onclick="showCategory('islamic')">🕌 <span data-bn="ইসলামিক 5in1" data-en="Islamic 5in1">Islamic 5in1</span></button><button class="catBtn activeLife" id="catLife" onclick="showCategory('life')">🏡 <span data-bn="লাইফ 7in1" data-en="Life 7in1">Life 7in1</span></button></div>
@@ -82,156 +82,156 @@ body.dark{background:#0f172a!important}body.dark .card,body.dark .tabs,body.dark
 <button class="backBtn" onclick="showCategory('life')">← <span data-bn="ফিরে যান" data-en="Back">Back</span></button>
 <div class="card">
 <h3>🧾 <span data-bn="আয়কর - সব বছর" data-en="Income Tax - All Years">Income Tax - All Years</span></h3><small>NBR • <span id="taxTopYear">2025-26 • AY 2026-27</span></small>
-<div class="tax-hero" style="margin-top:10px"><span data-bn="আপনার মোট কর" data-en="Your Total Tax">Your Total Tax</span><b id="t_dueHero">৳ 0</b><span id="t_heroSub">প্রতি মাসে ৳ 0 • হার 0%</span></div>
+<div class="tax-hero" style="margin-top:10px"><span data-bn="আপনার মোট কর" data-en="Your Total Tax">Your Total Tax</span><b id="t_dueHero">৳ 0</b><span id="t_heroSub">Per Month ৳ 0 • Rate 0%</span></div>
 <div class="stat-row"><div class="stat"><b id="t_statTaxable">0</b><span data-bn="করযোগ্য আয়" data-en="Taxable Income">Taxable Income</span></div><div class="stat"><b id="t_statRebate">0</b><span data-bn="রিবেট" data-en="Rebate">Rebate</span></div><div class="stat"><b id="t_statCat">General</b><span id="t_statCatLimit">3,50,000</span></div></div>
-<div class="aiBox" style="margin-top:12px"><b>🤖 AI Assistant</b><div class="tax-chat" id="taxAiChat">আসসালামু আলাইকুম! আমি আপনার কর সহায়ক।</div>
-<div><span class="tax-chip" onclick="taxAskChip(this)" data-bn="আমার বেতন ৮০,০০০, কর কত?" data-en="My salary is 80,000, what is tax?">আমার বেতন ৮০,০০০, কর কত?</span><span class="tax-chip" onclick="taxAskChip(this)" data-bn="মহিলাদের করমুক্ত সীমা কত?" data-en="Female tax free limit?">মহিলাদের করমুক্ত সীমা কত?</span><span class="tax-chip" onclick="taxAskChip(this)" data-bn="কর কীভাবে কমাবো?" data-en="How to reduce tax?">কর কীভাবে কমাবো?</span><span class="tax-chip" onclick="taxAskChip(this)" data-bn="এই বছরের স্ল্যাব কী?" data-en="What is slab this year?">এই বছরের স্ল্যাব কী?</span></div>
-<div style="display:flex;gap:6px;margin-top:8px"><input type="text" id="taxAiInput" placeholder="লিখুন..." style="margin-top:0"><button class="btn" style="width:52px;margin-top:0;background:#dc2626" onclick="taxStartVoice()">🎤</button><button class="btn" style="width:52px;margin-top:0;background:#4f46e5" onclick="taxAskAI()">➤</button></div>
-<div style="display:flex;gap:6px;margin-top:6px"><button class="btn" style="margin-top:0;background:#fff;color:#4f46e5;border:1.5px solid #4f46e5" onclick="taxSpeakAI()">উত্তরটি শুনুন</button><button class="btn" style="margin-top:0;background:#fff;color:#111;border:1.5px solid #ddd" onclick="taxStopSpeak()">থামান</button></div><p id="taxVoiceStatus" style="font-size:11px;color:#dc2626;margin-top:4px"></p></div>
-<div class="tax-cam"><div style="font-size:32px">📷</div><p style="font-size:12px">বেতন স্লিপের ছবি তুলুন। ছবি কোথাও সংরক্ষণ হবে না।</p>
+<div class="aiBox" style="margin-top:12px"><b>🤖 AI Assistant</b><div class="tax-chat" id="taxAiChat">Assalamu Alaikum! I am your tax assistant.</div>
+<div><span class="tax-chip" onclick="taxAskChip(this)" data-bn="আমার বেতন ৮০,০০০, কর কত?" data-en="My salary is 80,000, what is tax?">My salary is 80,000, what is tax?</span><span class="tax-chip" onclick="taxAskChip(this)" data-bn="মহিলাদের করমুক্ত সীমা কত?" data-en="Female tax free limit?">Female tax free limit?</span><span class="tax-chip" onclick="taxAskChip(this)" data-bn="কর কীভাবে কমাবো?" data-en="How to reduce tax?">How to reduce tax?</span><span class="tax-chip" onclick="taxAskChip(this)" data-bn="এই বছরের স্ল্যাব কী?" data-en="What is slab this year?">What is slab this year?</span></div>
+<div style="display:flex;gap:6px;margin-top:8px"><input type="text" id="taxAiInput" placeholder="Type..." style="margin-top:0"><button class="btn" style="width:52px;margin-top:0;background:#dc2626" onclick="taxStartVoice()">🎤</button><button class="btn" style="width:52px;margin-top:0;background:#4f46e5" onclick="taxAskAI()">➤</button></div>
+<div style="display:flex;gap:6px;margin-top:6px"><button class="btn" style="margin-top:0;background:#fff;color:#4f46e5;border:1.5px solid #4f46e5" onclick="taxSpeakAI()">Listen Answer</button><button class="btn" style="margin-top:0;background:#fff;color:#111;border:1.5px solid #ddd" onclick="taxStopSpeak()">Stop</button></div><p id="taxVoiceStatus" style="font-size:11px;color:#dc2626;margin-top:4px"></p></div>
+<div class="tax-cam"><div style="font-size:32px">📷</div><p style="font-size:12px">Take photo of salary slip. Photo will NOT be saved anywhere.</p>
 <input type="file" id="taxCamInput" accept="image/*" capture="environment" style="display:none" onchange="taxOnPhoto(this)">
-<button class="btn btn-gold" onclick="document.getElementById('taxCamInput').click()">ক্যামেরা খুলুন</button>
+<button class="btn btn-gold" onclick="document.getElementById('taxCamInput').click()">Open Camera</button>
 <img id="taxCamPreview" alt=""><p id="taxCamResult" style="font-size:12px;margin-top:6px"></p>
-<div id="taxCamActions" style="display:none"><label>ছবিতে দেখা মাসিক বেতন লিখুন:</label><input type="number" id="taxCamSalary" placeholder="64000"><button class="btn btn-tax" onclick="taxApplyCamSalary()">এই বেতন দিয়ে হিসাব করুন</button><button class="btn" style="background:#dc2626" onclick="taxDeletePhoto()">ছবি মুছে ফেলুন</button></div></div>
-<div class="tax-warn">সতর্কতা: ছবি সংরক্ষণ হবে না।</div>
-<label>আয়বর্ষ নির্বাচন</label>
+<div id="taxCamActions" style="display:none"><label>Enter monthly salary seen in photo:</label><input type="number" id="taxCamSalary" placeholder="64000"><button class="btn btn-tax" onclick="taxApplyCamSalary()">Calculate with this salary</button><button class="btn" style="background:#dc2626" onclick="taxDeletePhoto()">Delete Photo</button></div></div>
+<div class="tax-warn">Warning: Photo will NOT be saved.</div>
+<label>Select Income Year</label>
 <div class="tax-year" id="taxYearPill">
 <div data-year="2023-24" onclick="taxSetYear(this,'2023-24')">2023-24</div>
 <div data-year="2024-25" onclick="taxSetYear(this,'2024-25')">2024-25</div>
-<div data-year="2025-26" class="active" onclick="taxSetYear(this,'2025-26')">2025-26<span>বর্তমান</span></div>
-<div data-year="2026-27" onclick="taxSetYear(this,'2026-27')">2026-27<span>প্রস্তাবিত</span></div></div>
-<p class="small" id="taxYearInfo">2025-26 সালে সাধারণ করমুক্ত সীমা ৩,৫০,০০০ টাকা।</p>
-<label>করদাতার শ্রেণী</label>
+<div data-year="2025-26" class="active" onclick="taxSetYear(this,'2025-26')">2025-26<span>Current</span></div>
+<div data-year="2026-27" onclick="taxSetYear(this,'2026-27')">2026-27<span>Proposed</span></div></div>
+<p class="small" id="taxYearInfo">In 2025-26, general tax-free limit is 350,000 Taka.</p>
+<label>Taxpayer Category</label>
 <div class="tax-cat" id="taxCatList">
-<div class="tax-cat-item active" data-cat="general" onclick="taxSetCat(this,'general')">👤 <div><b>সাধারণ করদাতা</b><br><small class="tax-cat-limit">করমুক্ত: ৩,৫০,০০০ টাকা</small></div></div>
-<div class="tax-cat-item" data-cat="female" onclick="taxSetCat(this,'female')">👩 <div><b>মহিলা করদাতা</b><br><small class="tax-cat-limit">করমুক্ত: ৪,০০,০০০ টাকা</small></div></div>
-<div class="tax-cat-item" data-cat="senior" onclick="taxSetCat(this,'senior')">🧓 <div><b>জ্যেষ্ঠ নাগরিক (৬৫+)</b><br><small class="tax-cat-limit">করমুক্ত: ৪,০০,০০০ টাকা</small></div></div>
-<div class="tax-cat-item" data-cat="third" onclick="taxSetCat(this,'third')">⚧️ <div><b>তৃতীয় লিঙ্গ</b><br><small class="tax-cat-limit">করমুক্ত: ৪,৭৫,০০০ টাকা</small></div></div>
-<div class="tax-cat-item" data-cat="disabled" onclick="taxSetCat(this,'disabled')">♿ <div><b>প্রতিবন্ধী</b><br><small class="tax-cat-limit">করমুক্ত: ৪,৭৫,০০০ টাকা</small></div></div>
-<div class="tax-cat-item" data-cat="freedom" onclick="taxSetCat(this,'freedom')">🎖️ <div><b>মুক্তিযোদ্ধা</b><br><small class="tax-cat-limit">করমুক্ত: ৫,০০,০০০ টাকা</small></div></div></div>
-<label>প্রতিবন্ধী সন্তান / পোষ্য</label>
-<div class="tax-step"><div><b>কতজন?</b><br><span class="small">প্রতি জন +৫০,০০০ টাকা</span></div><div style="display:flex;gap:10px;align-items:center"><button onclick="taxChangeDep(-1)">-</button><b id="taxDepCount">০</b><button onclick="taxChangeDep(1)">+</button></div></div>
-<label>অবস্থান</label>
+<div class="tax-cat-item active" data-cat="general" onclick="taxSetCat(this,'general')">👤 <div><b>General Taxpayer</b><br><small class="tax-cat-limit">Tax Free: 350,000 Taka</small></div></div>
+<div class="tax-cat-item" data-cat="female" onclick="taxSetCat(this,'female')">👩 <div><b>Female Taxpayer</b><br><small class="tax-cat-limit">Tax Free: 400,000 Taka</small></div></div>
+<div class="tax-cat-item" data-cat="senior" onclick="taxSetCat(this,'senior')">🧓 <div><b>Senior Citizen (65+)</b><br><small class="tax-cat-limit">Tax Free: 400,000 Taka</small></div></div>
+<div class="tax-cat-item" data-cat="third" onclick="taxSetCat(this,'third')">⚧️ <div><b>Third Gender</b><br><small class="tax-cat-limit">Tax Free: 475,000 Taka</small></div></div>
+<div class="tax-cat-item" data-cat="disabled" onclick="taxSetCat(this,'disabled')">♿ <div><b>Person with Disability</b><br><small class="tax-cat-limit">Tax Free: 475,000 Taka</small></div></div>
+<div class="tax-cat-item" data-cat="freedom" onclick="taxSetCat(this,'freedom')">🎖️ <div><b>Freedom Fighter</b><br><small class="tax-cat-limit">Tax Free: 500,000 Taka</small></div></div></div>
+<label>Disabled Child / Dependent</label>
+<div class="tax-step"><div><b>How many?</b><br><span class="small">+50,000 Taka per person</span></div><div style="display:flex;gap:10px;align-items:center"><button onclick="taxChangeDep(-1)">-</button><b id="taxDepCount">0</b><button onclick="taxChangeDep(1)">+</button></div></div>
+<label>Location</label>
 <div class="tax-loc" id="taxLocList">
-<div class="active" data-loc="dhaka" onclick="taxSetLoc(this,'dhaka')">📍 ঢাকা / চট্টগ্রাম<br><small class="tax-loc-min">৫,০০০</small></div>
-<div data-loc="otherCity" onclick="taxSetLoc(this,'otherCity')">📍 অন্য সিটি<br><small class="tax-loc-min">৪,০০০</small></div>
-<div data-loc="outside" onclick="taxSetLoc(this,'outside')">📍 সিটির বাইরে<br><small class="tax-loc-min">৩,০০০</small></div></div>
-<p class="small" id="taxMinShow" style="color:#006A4E;font-weight:800">প্রযোজ্য ন্যূনতম কর: ৫,০০০ টাকা</p>
-<label>মাসিক মোট বেতন</label><input type="number" id="t_monthly" value="64000" oninput="calcTax()">
-<label>বছরে মোট বোনাস</label><input type="number" id="t_bonus" value="130000" oninput="calcTax()">
-<label>বার্ষিক অন্যান্য আয়</label><input type="number" id="t_other" value="0" oninput="calcTax()">
-<label>মোট বিনিয়োগ (ডিপিএস, সঞ্চয়পত্র, বীমা)</label><input type="number" id="t_invest" value="0" oninput="calcTax()">
-<button class="btn btn-tax" onclick="calcTax()">✨ ট্যাক্স বের করুন</button>
+<div class="active" data-loc="dhaka" onclick="taxSetLoc(this,'dhaka')">📍 Dhaka / Chattogram<br><small class="tax-loc-min">5,000</small></div>
+<div data-loc="otherCity" onclick="taxSetLoc(this,'otherCity')">📍 Other City<br><small class="tax-loc-min">4,000</small></div>
+<div data-loc="outside" onclick="taxSetLoc(this,'outside')">📍 Outside City<br><small class="tax-loc-min">3,000</small></div></div>
+<p class="small" id="taxMinShow" style="color:#006A4E;font-weight:800">Applicable Minimum Tax: 5,000 Taka</p>
+<label>Monthly Total Salary</label><input type="number" id="t_monthly" value="64000" oninput="calcTax()">
+<label>Total Bonus in Year</label><input type="number" id="t_bonus" value="130000" oninput="calcTax()">
+<label>Other Income in Year</label><input type="number" id="t_other" value="0" oninput="calcTax()">
+<label>Total Investment (DPS, Sanchayapatra, Insurance)</label><input type="number" id="t_invest" value="0" oninput="calcTax()">
+<button class="btn btn-tax" onclick="calcTax()">✨ Calculate Tax</button>
 <div id="t_res" class="result">Result here</div>
 <div id="t_slab" class="result" style="background:#eef2ff;border-color:#a5b4fc"></div>
-<button class="btn btn-print" onclick="printTab('tax')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div>
+<button class="btn btn-print" onclick="printTab('tax')">🖨️ Print Result Only</button></div>
 <div class="adBox" id="adBox1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
-<div class="card" style="background:linear-gradient(135deg,#fff7ed,#fef3c7)"><h3>টিআইএন যাচাই</h3><p class="small">আপনার ১২ সংখ্যার টিআইএন নম্বর লিখুন।</p>
-<label>টিআইএন নম্বর (১২ সংখ্যা)</label><input type="text" id="taxTinInput" placeholder="যেমন: 123456789012" maxlength="12" inputmode="numeric" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
-<div style="display:flex;gap:6px"><button class="btn btn-gold" style="flex:2" onclick="taxCheckTIN()">টিআইএন যাচাই করুন</button><button class="btn" style="flex:1;background:#fff;color:#111;border:1.5px solid #ddd" onclick="taxClearTIN()">মুছুন</button></div>
-<div id="taxTinResult" class="tax-tin-result"></div><p class="small">দ্রষ্টব্য: এই অ্যাপ আপনার টিআইএন সংরক্ষণ করে না।</p>
-<button class="btn" style="background:#0f5132" onclick="window.open('https://secure.incometax.gov.bd','_blank')">অফিসিয়াল ই-টিআইএন সাইটে যাচাই করুন ↗</button>
-<button class="btn" style="background:#fff;color:#0f5132;border:2px solid #0f5132" onclick="window.open('https://etaxnbr.gov.bd','_blank')">অফিসিয়াল ই-রিটার্নে যান ↗</button></div>
-<div class="card"><h3>গুরুত্বপূর্ণ সরকারি লিংক</h3><div class="tax-govt">
-<a href="https://www.nbr.gov.bd" target="_blank" rel="noopener">🏛️<b>জাতীয় রাজস্ব বোর্ড</b><small>nbr.gov.bd</small></a>
-<a href="https://etaxnbr.gov.bd" target="_blank" rel="noopener">🧾<b>ই-রিটার্ন</b><small>etaxnbr.gov.bd</small></a>
-<a href="https://secure.incometax.gov.bd" target="_blank" rel="noopener">🪪<b>ই-টিআইএন</b><small>secure.incometax.gov.bd</small></a>
-<a href="https://www.bb.org.bd" target="_blank" rel="noopener">🏦<b>বাংলাদেশ ব্যাংক</b><small>bb.org.bd</small></a></div>
-<p class="small">সতর্কতা: এই লিংকগুলো সরকারি অফিসিয়াল সাইট। এই অ্যাপ কোনো সরকারি অ্যাপ নয়।</p></div>
-<div class="card" style="background:#fff7ed;border:1.5px solid #fdba74"><b style="font-size:12px">সতর্কবার্তা - অবশ্যই পড়ুন</b><p style="font-size:11px;line-height:1.6;margin-top:6px">এটি জাতীয় রাজস্ব বোর্ড বা কোনো সরকারি প্রতিষ্ঠানের অফিসিয়াল অ্যাপ নয়। এটি শুধু আনুমানিক হিসাবের জন্য তৈরি সহায়ক অ্যাপ। প্রকৃত রিটার্ন জমা দেওয়ার আগে অবশ্যই nbr.gov.bd বা একজন কর আইনজীবীর সঙ্গে মিলিয়ে নেবেন। টিআইএন ও ছবি সংরক্ষণ হবে না।</p></div></div>
-<div id="zakat" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← ফিরে যান</button><div class="card"><h3>🤲 যাকাত ক্যালকুলেটর</h3><small>রূপার নিসাব ৬১২.৩৬ গ্রাম</small>
-<div class="price-box"><b>⚙️ আজকের বাজার দর</b>
-<label>স্বর্ণের দাম - প্রতি গ্রাম ৳</label><input type="number" id="goldPrice" value="12500" oninput="savePrice();updateGoldCalc()">
-<label>রূপার দাম - প্রতি গ্রাম ৳</label><input type="number" id="silverPrice" value="1450" oninput="savePrice();updateGoldCalc()"><p style="font-size:11px;color:#666;margin-top:6px">Nisab: <span id="nisabShow">৳ 8,87,922</span></p></div>
-<label>নগদ + ব্যাংক ৳</label><input type="number" id="z_cash" placeholder="200000">
-<label>স্বর্ণ গ্রাম</label><input type="number" id="z_gGr" placeholder="50" oninput="updateGoldCalc()">
-<label>স্বর্ণ মূল্য ৳ Auto</label><input type="number" id="z_gold" readonly style="background:#f9f9f9">
-<label>অন্যান্য + পাওনা ৳</label><input type="number" id="z_other">
-<label>ঋণ বাদ ৳</label><input type="number" id="z_debt">
-<button class="btn btn-zakat" onclick="calcZakat()">🤲 যাকাত বের করুন</button><div id="z_res" class="result">Nisab ~88k</div><button class="btn btn-print" onclick="printTab('zakat')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div id="fitra" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← ফিরে যান</button><div class="card"><h3>🌙 ফিতরা ২০২৬</h3>
-<label>সদস্য সংখ্যা</label><input type="number" id="f_cnt" value="5">
-<label>ধরন</label><select id="f_type"><option value="115">আটা 115৳</option><option value="400">যব 400৳</option><option value="820">কিশমিশ 820৳</option><option value="1690">খেজুর 1690৳</option><option value="2970">পনির 2970৳</option></select>
-<button class="btn btn-fitra" onclick="calcFitra()">🌙 মোট ফিতরা</button><div id="f_res" class="result"></div><button class="btn btn-print" onclick="printTab('fitra')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div id="faraiz" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← ফিরে যান</button><div class="card"><h3>⚖️ ফরায়েজ বন্টন</h3>
-<label>মোট সম্পত্তি ৳</label><input type="number" id="fa_total" value="1000000">
-<label>মৃত ব্যক্তি কে ছিলেন?</label><select id="fa_gender" onchange="toggleSpouse()"><option value="male">মৃত ব্যক্তি পুরুষ - স্ত্রী আছে</option><option value="female">মৃত ব্যক্তি মহিলা - স্বামী আছে</option></select>
-<div id="spouseBox"><label>স্ত্রী সংখ্যা</label><select id="fa_wife"><option value="0">স্ত্রী নেই</option><option value="1" selected>1 স্ত্রী</option></select></div>
-<div id="husbandBox" style="display:none"><label>স্বামী আছে?</label><select id="fa_hus"><option value="0" selected>স্বামী নেই</option><option value="1">স্বামী আছে</option></select></div>
-<label style="margin-top:12px;color:#00695c">👨‍👩‍👧 বাবা - মা</label><div style="display:flex;gap:6px"><div style="flex:1"><label style="margin-top:0">বাবা</label><select id="fa_father"><option value="0">নেই</option><option value="1">আছে</option></select></div><div style="flex:1"><label style="margin-top:0">মা</label><select id="fa_mother"><option value="0">নেই</option><option value="1">আছে</option></select></div></div>
-<label style="margin-top:12px;color:#00695c">👦👧 ছেলে - মেয়ে</label><div style="display:flex;gap:6px"><input type="number" id="fa_son" value="2" placeholder="ছেলে"><input type="number" id="fa_dau" value="1" placeholder="মেয়ে"></div>
-<label style="margin-top:12px;color:#00695c">👫 ভাই - বোন</label><div style="display:flex;gap:6px"><input type="number" id="fa_bro" value="0" placeholder="ভাই"><input type="number" id="fa_sis" value="0" placeholder="বোন"></div>
-<label style="margin-top:12px;color:#00695c">👶 ভাতিজা - ভাগনে</label><div style="display:flex;gap:6px"><input type="number" id="fa_vatija" value="0" placeholder="ভাতিজা"><input type="number" id="fa_vagne" value="0" placeholder="ভাগনে"></div>
-<button class="btn btn-faraiz" onclick="calcFaraiz()">⚖️ বন্টন করুন</button><div id="fa_res" class="result">ফলাফল এখানে</div><button class="btn btn-print" onclick="printTab('faraiz')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div id="qurbani" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← ফিরে যান</button><div class="card"><h3>🐄 কোরবানি ভাগ</h3><small>Eid Special - Cow 7 Shares, Camel 10 Shares</small>
-<label>পশুর ধরন</label><select id="qb_type" onchange="qbChange()"><option value="cow">গরু / মহিষ (7 ভাগ)</option><option value="goat">ছাগল / ভেড়া (1 ভাগ)</option><option value="camel">উট (10 ভাগ)</option></select>
-<label>মোট দাম ৳</label><input type="number" id="qb_price" value="70000">
-<label>কতজনের ভাগ?</label><input type="number" id="qb_share" value="7">
-<label>কসাই খরচ ৳</label><input type="number" id="qb_extra" value="3000">
-<button class="btn btn-qurbani" onclick="calcQurbani()">🐄 ভাগের হিসাব</button><div id="qb_res" class="result">Result here</div><button class="btn btn-print" onclick="printTab('qurbani')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div id="tasbih" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← ফিরে যান</button><div class="card" style="text-align:center"><h3>📿 ডিজিটাল তাসবিহ</h3><small>প্রতিদিনের জিকির</small>
-<label style="text-align:left">জিকির নির্বাচন করুন</label><select id="zikr_type" onchange="resetTasbih()"><option value="SubhanAllah">সুবহানাল্লাহ (33)</option><option value="Alhamdulillah">আলহামদুলিল্লাহ (33)</option><option value="AllahuAkbar">আল্লাহু আকবার (34)</option><option value="LaIlaha">লা ইলাহা ইল্লাল্লাহ (100)</option><option value="Astagfirullah">আস্তাগফিরুল্লাহ (100)</option><option value="Durud">দরুদ শরীফ (100)</option></select>
-<div class="tasbih-circle" id="tasbihCount" onclick="addTasbih()">0</div><p id="zikrName" style="font-weight:800;color:#006A4E;font-size:18px">সুবহানাল্লাহ</p><p style="font-size:12px;color:#666;margin-top:4px">Tap • Target: <span id="target" style="font-weight:900">33</span></p>
+<div class="card" style="background:linear-gradient(135deg,#fff7ed,#fef3c7)"><h3>TIN Verification</h3><p class="small">Enter your 12-digit TIN number.</p>
+<label>TIN Number (12 digits)</label><input type="text" id="taxTinInput" placeholder="e.g: 123456789012" maxlength="12" inputmode="numeric" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+<div style="display:flex;gap:6px"><button class="btn btn-gold" style="flex:2" onclick="taxCheckTIN()">Verify TIN</button><button class="btn" style="flex:1;background:#fff;color:#111;border:1.5px solid #ddd" onclick="taxClearTIN()">Clear</button></div>
+<div id="taxTinResult" class="tax-tin-result"></div><p class="small">Note: This app does NOT save your TIN.</p>
+<button class="btn" style="background:#0f5132" onclick="window.open('https://secure.incometax.gov.bd','_blank')">Verify on Official e-TIN Site ↗</button>
+<button class="btn" style="background:#fff;color:#0f5132;border:2px solid #0f5132" onclick="window.open('https://etaxnbr.gov.bd','_blank')">Go to Official e-Return ↗</button></div>
+<div class="card"><h3>Important Govt Links</h3><div class="tax-govt">
+<a href="https://www.nbr.gov.bd" target="_blank" rel="noopener">🏛️<b>National Board of Revenue</b><small>nbr.gov.bd</small></a>
+<a href="https://etaxnbr.gov.bd" target="_blank" rel="noopener">🧾<b>e-Return</b><small>etaxnbr.gov.bd</small></a>
+<a href="https://secure.incometax.gov.bd" target="_blank" rel="noopener">🪪<b>e-TIN</b><small>secure.incometax.gov.bd</small></a>
+<a href="https://www.bb.org.bd" target="_blank" rel="noopener">🏦<b>Bangladesh Bank</b><small>bb.org.bd</small></a></div>
+<p class="small">Warning: These are official govt sites. This app is NOT a govt app.</p></div>
+<div class="card" style="background:#fff7ed;border:1.5px solid #fdba74"><b style="font-size:12px">Warning - Must Read</b><p style="font-size:11px;line-height:1.6;margin-top:6px">This is NOT an official app of National Board of Revenue or any govt institution. This is only a helper app for approximate calculation. Before filing real return, please check with nbr.gov.bd or a tax lawyer. TIN and photo will NOT be saved.</p></div></div>
+<div id="zakat" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← Back</button><div class="card"><h3>🤲 Zakat Calculator</h3><small>Silver Nisab 612.36 Gram</small>
+<div class="price-box"><b>⚙️ Today's Market Price</b>
+<label>Gold Price - Per Gram ৳</label><input type="number" id="goldPrice" value="12500" oninput="savePrice();updateGoldCalc()">
+<label>Silver Price - Per Gram ৳</label><input type="number" id="silverPrice" value="1450" oninput="savePrice();updateGoldCalc()"><p style="font-size:11px;color:#666;margin-top:6px">Nisab: <span id="nisabShow">৳ 8,87,922</span></p></div>
+<label>Cash + Bank ৳</label><input type="number" id="z_cash" placeholder="200000">
+<label>Gold Gram</label><input type="number" id="z_gGr" placeholder="50" oninput="updateGoldCalc()">
+<label>Gold Value ৳ Auto</label><input type="number" id="z_gold" readonly style="background:#f9f9f9">
+<label>Others + Receivable ৳</label><input type="number" id="z_other">
+<label>Debt Minus ৳</label><input type="number" id="z_debt">
+<button class="btn btn-zakat" onclick="calcZakat()">🤲 Calculate Zakat</button><div id="z_res" class="result">Nisab ~88k</div><button class="btn btn-print" onclick="printTab('zakat')">🖨️ Print Result Only</button></div></div>
+<div id="fitra" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← Back</button><div class="card"><h3>🌙 Fitra 2026</h3>
+<label>Number of Members</label><input type="number" id="f_cnt" value="5">
+<label>Type</label><select id="f_type"><option value="115">Wheat 115৳</option><option value="400">Barley 400৳</option><option value="820">Raisin 820৳</option><option value="1690">Dates 1690৳</option><option value="2970">Cheese 2970৳</option></select>
+<button class="btn btn-fitra" onclick="calcFitra()">🌙 Total Fitra</button><div id="f_res" class="result"></div><button class="btn btn-print" onclick="printTab('fitra')">🖨️ Print Result Only</button></div></div>
+<div id="faraiz" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← Back</button><div class="card"><h3>⚖️ Faraiz Distribution</h3>
+<label>Total Property ৳</label><input type="number" id="fa_total" value="1000000">
+<label>Who was deceased?</label><select id="fa_gender" onchange="toggleSpouse()"><option value="male">Deceased Male - Wife Exists</option><option value="female">Deceased Female - Husband Exists</option></select>
+<div id="spouseBox"><label>Number of Wives</label><select id="fa_wife"><option value="0">No Wife</option><option value="1" selected>1 Wife</option></select></div>
+<div id="husbandBox" style="display:none"><label>Husband Exists?</label><select id="fa_hus"><option value="0" selected>No Husband</option><option value="1">Husband Exists</option></select></div>
+<label style="margin-top:12px;color:#00695c">👨‍👩‍👧 Father - Mother</label><div style="display:flex;gap:6px"><div style="flex:1"><label style="margin-top:0">Father</label><select id="fa_father"><option value="0">No</option><option value="1">Yes</option></select></div><div style="flex:1"><label style="margin-top:0">Mother</label><select id="fa_mother"><option value="0">No</option><option value="1">Yes</option></select></div></div>
+<label style="margin-top:12px;color:#00695c">👦👧 Son - Daughter</label><div style="display:flex;gap:6px"><input type="number" id="fa_son" value="2" placeholder="Son"><input type="number" id="fa_dau" value="1" placeholder="Daughter"></div>
+<label style="margin-top:12px;color:#00695c">👫 Brother - Sister</label><div style="display:flex;gap:6px"><input type="number" id="fa_bro" value="0" placeholder="Brother"><input type="number" id="fa_sis" value="0" placeholder="Sister"></div>
+<label style="margin-top:12px;color:#00695c">👶 Nephew - Niece</label><div style="display:flex;gap:6px"><input type="number" id="fa_vatija" value="0" placeholder="Nephew"><input type="number" id="fa_vagne" value="0" placeholder="Niece"></div>
+<button class="btn btn-faraiz" onclick="calcFaraiz()">⚖️ Distribute</button><div id="fa_res" class="result">Result here</div><button class="btn btn-print" onclick="printTab('faraiz')">🖨️ Print Result Only</button></div></div>
+<div id="qurbani" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← Back</button><div class="card"><h3>🐄 Qurbani Share</h3><small>Eid Special - Cow 7 Shares, Camel 10 Shares</small>
+<label>Animal Type</label><select id="qb_type" onchange="qbChange()"><option value="cow">Cow / Buffalo (7 Shares)</option><option value="goat">Goat / Sheep (1 Share)</option><option value="camel">Camel (10 Shares)</option></select>
+<label>Total Price ৳</label><input type="number" id="qb_price" value="70000">
+<label>How Many Shares?</label><input type="number" id="qb_share" value="7">
+<label>Butcher Cost ৳</label><input type="number" id="qb_extra" value="3000">
+<button class="btn btn-qurbani" onclick="calcQurbani()">🐄 Share Calculation</button><div id="qb_res" class="result">Result here</div><button class="btn btn-print" onclick="printTab('qurbani')">🖨️ Print Result Only</button></div></div>
+<div id="tasbih" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← Back</button><div class="card" style="text-align:center"><h3>📿 Digital Tasbih</h3><small>Daily Zikir</small>
+<label style="text-align:left">Select Zikir</label><select id="zikr_type" onchange="resetTasbih()"><option value="SubhanAllah">SubhanAllah (33)</option><option value="Alhamdulillah">Alhamdulillah (33)</option><option value="AllahuAkbar">Allahu Akbar (34)</option><option value="LaIlaha">La Ilaha Illallah (100)</option><option value="Astagfirullah">Astagfirullah (100)</option><option value="Durud">Durud Sharif (100)</option></select>
+<div class="tasbih-circle" id="tasbihCount" onclick="addTasbih()">0</div><p id="zikrName" style="font-weight:800;color:#006A4E;font-size:18px">SubhanAllah</p><p style="font-size:12px;color:#666;margin-top:4px">Tap • Target: <span id="target" style="font-weight:900">33</span></p>
 <div style="display:flex;gap:8px;margin-top:10px"><button class="btn btn-tasbih" style="flex:1" onclick="resetTasbih()">🔄 Reset</button><button class="btn" style="flex:1;background:#666" onclick="vibrateTest()">📳 Vibrate</button></div>
-<div id="tasbih_history" class="result">আজ মোট: 0 বার</div><button class="btn btn-print" onclick="printTab('tasbih')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div id="donate" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← ফিরে যান</button><div class="card"><h3>❤️ ভালো কাজের জন্য দান</h3><small>Education & Charity by Dr. Sumaiya Mohammad</small>
-<p style="font-size:12px;margin:8px 0;line-height:1.5">এটা সাধারণ দান (সদকা), যাকাত নয়।</p>
+<div id="tasbih_history" class="result">Today Total: 0 times</div><button class="btn btn-print" onclick="printTab('tasbih')">🖨️ Print Result Only</button></div></div>
+<div id="donate" class="panel"><button class="backBtn" onclick="showCategory('islamic')">← Back</button><div class="card"><h3>❤️ Donation for Good Cause</h3><small>Education & Charity by Dr. Sumaiya Mohammad</small>
+<p style="font-size:12px;margin:8px 0;line-height:1.5">This is general donation (Sadaka), NOT Zakat.</p>
 <div class="bkash-card">🌸 bKash Donation BD<br><a href="tel:01841701642">01841701642</a><br><span style="font-size:11px">Send Money • Ref: Good Cause</span></div>
 <button class="btn btn-donate" onclick="window.location.href='tel:01841701642'">bKash: 01841701642</button></div></div>
-<div id="jomi" class="panel"><button class="backBtn" onclick="showCategory('life')">← ফিরে যান</button><div class="card"><h3>🏡 জমি কনভার্টার</h3><label>জমির পরিমাণ (শতাংশ)</label><input type="number" id="j_dec" value="10" oninput="calcJomi()"><div class="result" id="j_res"></div><label>দৈর্ঘ্য (ফুট)</label><input type="number" id="j_len" value="60"><label>প্রস্থ (ফুট)</label><input type="number" id="j_wid" value="40"><button class="btn btn-teal" onclick="calcJomiPlot()">প্লট → শতাংশ বের করুন</button><div id="j_plot" class="result"></div></div><div class="card"><h3>💰 জমির দাম + সরকারি ফি</h3><label>মোট শতাংশ</label><input type="number" id="j_totalDec" value="10"><label>দাম প্রতি শতাংশ (টাকা)</label><input type="number" id="j_price" value="800000"><button class="btn btn-teal" onclick="calcJomiPrice()">মোট দাম + ফি হিসাব</button><div id="j_priceRes" class="result"></div><button class="btn btn-print" onclick="printTab('jomi')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div id="biye" class="panel"><button class="backBtn" onclick="showCategory('life')">← ফিরে যান</button><div class="subTabs"><button class="active" onclick="showBiyeSub('budget',this)">💍 বাজেট</button><button onclick="showBiyeSub('den',this)">🕌 দেনমোহর</button><button onclick="showBiyeSub('match',this)">❤️ ম্যাচমেকিং</button></div>
-<div id="biye_budget"><div class="card"><h3>💍 বিয়ে বাজেট - সম্পূর্ণ খরচ</h3>
-<div class="row"><div><label>মেহমান</label><input type="number" id="b_guest" value="300"></div><div><label>খাবার প্রতি জন (টাকা)</label><input type="number" id="b_food" value="600"></div></div>
-<label>দেনমোহর (টাকা)</label><input type="number" id="b_den" value="500000">
-<label>স্বর্ণ - ভরি</label><input type="number" id="b_goldBori" value="5"><label>স্বর্ণের দাম প্রতি ভরি (টাকা)</label><input type="number" id="b_goldPrice" value="145000">
-<label>ডেকোর + স্টেজ (টাকা)</label><input type="number" id="b_decor" value="80000">
-<label>ফটোগ্রাফার + ভিডিও (টাকা)</label><input type="number" id="b_photo" value="50000">
-<label>কমিউনিটি সেন্টার / হল (টাকা)</label><input type="number" id="b_hall" value="100000">
-<label>ড্রেস - বর + কনে (টাকা)</label><input type="number" id="b_dress" value="80000">
-<button class="btn btn-pink" onclick="calcBiye()">বিয়ের মোট খরচ বের করুন</button><div id="b_res" class="result"></div><button class="share" onclick="shareBiye()">📱 হোয়াটসঅ্যাপে শেয়ার করুন</button><button class="btn btn-print" onclick="printTab('biye')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div id="biye_den" style="display:none"><div class="card"><h3>🕌 দেনমোহর ক্যালকুলেটর</h3><label>দেনমোহর মোট (টাকা)</label><input type="number" id="b_den2" value="500000"><label>নগদ দিবেন (টাকা)</label><input type="number" id="b_denPaid" value="100000"><button class="btn btn-pink" onclick="calcDenmohor()">বাকি দেনমোহর হিসাব</button><div id="b_denRes" class="result"></div></div></div>
+<div id="jomi" class="panel"><button class="backBtn" onclick="showCategory('life')">← Back</button><div class="card"><h3>🏡 Land Converter</h3><label>Land Amount (Decimal)</label><input type="number" id="j_dec" value="10" oninput="calcJomi()"><div class="result" id="j_res"></div><label>Length (Feet)</label><input type="number" id="j_len" value="60"><label>Width (Feet)</label><input type="number" id="j_wid" value="40"><button class="btn btn-teal" onclick="calcJomiPlot()">Plot → Calculate Decimal</button><div id="j_plot" class="result"></div></div><div class="card"><h3>💰 Land Price + Govt Fee</h3><label>Total Decimal</label><input type="number" id="j_totalDec" value="10"><label>Price Per Decimal (Taka)</label><input type="number" id="j_price" value="800000"><button class="btn btn-teal" onclick="calcJomiPrice()">Total Price + Fee</button><div id="j_priceRes" class="result"></div><button class="btn btn-print" onclick="printTab('jomi')">🖨️ Print Result Only</button></div></div>
+<div id="biye" class="panel"><button class="backBtn" onclick="showCategory('life')">← Back</button><div class="subTabs"><button class="active" onclick="showBiyeSub('budget',this)">💍 Budget</button><button onclick="showBiyeSub('den',this)">🕌 Denmohor</button><button onclick="showBiyeSub('match',this)">❤️ Matchmaking</button></div>
+<div id="biye_budget"><div class="card"><h3>💍 Wedding Budget - Full Cost</h3>
+<div class="row"><div><label>Guests</label><input type="number" id="b_guest" value="300"></div><div><label>Food Per Person (Taka)</label><input type="number" id="b_food" value="600"></div></div>
+<label>Denmohor (Taka)</label><input type="number" id="b_den" value="500000">
+<label>Gold - Bori</label><input type="number" id="b_goldBori" value="5"><label>Gold Price Per Bori (Taka)</label><input type="number" id="b_goldPrice" value="145000">
+<label>Decor + Stage (Taka)</label><input type="number" id="b_decor" value="80000">
+<label>Photographer + Video (Taka)</label><input type="number" id="b_photo" value="50000">
+<label>Community Center / Hall (Taka)</label><input type="number" id="b_hall" value="100000">
+<label>Dress - Groom + Bride (Taka)</label><input type="number" id="b_dress" value="80000">
+<button class="btn btn-pink" onclick="calcBiye()">Calculate Wedding Total</button><div id="b_res" class="result"></div><button class="share" onclick="shareBiye()">📱 Share on WhatsApp</button><button class="btn btn-print" onclick="printTab('biye')">🖨️ Print Result Only</button></div></div>
+<div id="biye_den" style="display:none"><div class="card"><h3>🕌 Denmohor Calculator</h3><label>Total Denmohor (Taka)</label><input type="number" id="b_den2" value="500000"><label>Will Pay Now (Taka)</label><input type="number" id="b_denPaid" value="100000"><button class="btn btn-pink" onclick="calcDenmohor()">Remaining Denmohor</button><div id="b_denRes" class="result"></div></div></div>
 <div id="biye_match" style="display:none">
-<div class="card" style="border:2px solid #e2136e;text-align:center"><h3 style="color:#e2136e">💘 Love Calculator - Fun Only!</h3><p class="small">শুধু মজার জন্য - আসল সিদ্ধান্ত নয়!</p>
-<div class="row"><div><label>💙 ছেলের নাম</label><input id="loveX" placeholder="আরিফ"></div><div><label>❤️ মেয়ের নাম</label><input id="loveY" placeholder="ফাতিমা"></div></div>
-<button class="btn btn-heart" onclick="calcLove()">💘 Love % বের করুন</button><div id="loveRes" class="result" style="display:none"></div><div class="matchBar" id="loveBar" style="display:none"><div class="matchFill" id="loveFill"></div></div><p class="small">⚠️ এটা শুধু মজা! বিয়ের সিদ্ধান্ত পরিবার + দ্বীন দেখে নেবেন।</p></div>
-<div class="card" style="border:2px solid #db2777"><h3 style="color:#db2777">❤️ ম্যাচমেকিং - ১০টি বৈশিষ্ট্য তুলনা</h3><p class="small">হালাল ম্যাচমেকিং • ১০০% প্রাইভেসি • ছবি লাগবে না</p>
-<div class="row"><div><label>ছেলের নাম</label><input id="m_groom" placeholder="আরিফ"></div><div><label>মেয়ের নাম</label><input id="m_bride" placeholder="ফাতিমা"></div></div>
-<div class="row"><div><label>ছেলের বয়স</label><input type="number" id="m_gAge" value="26"></div><div><label>মেয়ের বয়স</label><input type="number" id="m_bAge" value="22"></div></div>
+<div class="card" style="border:2px solid #e2136e;text-align:center"><h3 style="color:#e2136e">💘 Love Calculator - Fun Only!</h3><p class="small">Only for fun - NOT real decision!</p>
+<div class="row"><div><label>💙 Boy Name</label><input id="loveX" placeholder="Arif"></div><div><label>❤️ Girl Name</label><input id="loveY" placeholder="Fatima"></div></div>
+<button class="btn btn-heart" onclick="calcLove()">💘 Calculate Love %</button><div id="loveRes" class="result" style="display:none"></div><div class="matchBar" id="loveBar" style="display:none"><div class="matchFill" id="loveFill"></div></div><p class="small">⚠️ Only for fun! For marriage, check family + Deen.</p></div>
+<div class="card" style="border:2px solid #db2777"><h3 style="color:#db2777">❤️ Matchmaking - Compare 10 Features</h3><p class="small">Halal Matchmaking • 100% Privacy • No Photo Needed</p>
+<div class="row"><div><label>Groom Name</label><input id="m_groom" placeholder="Arif"></div><div><label>Bride Name</label><input id="m_bride" placeholder="Fatima"></div></div>
+<div class="row"><div><label>Groom Age</label><input type="number" id="m_gAge" value="26"></div><div><label>Bride Age</label><input type="number" id="m_bAge" value="22"></div></div>
 <div id="matchFeatures"></div>
-<button class="btn btn-heart" onclick="calcMatchNew()">❤️ মিল যাচাই করুন - ১০টি বৈশিষ্ট্য</button><div id="m_res" class="result" style="display:none"></div><div class="matchBar" id="m_bar" style="display:none"><div class="matchFill" id="m_fill"></div></div><div id="m_detail" class="result" style="display:none"></div>
-<button class="share" onclick="shareMatch()">📱 ম্যাচ রিপোর্ট শেয়ার</button><button class="btn btn-print" onclick="printTab('biye')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div></div>
-<div id="dokan" class="panel"><button class="backBtn" onclick="showCategory('life')">← ফিরে যান</button><div class="card"><h3>🏪 দোকান প্রাইসিং + লাভ</h3>
-<label>পণ্যের নাম</label><input id="d_name" value="Chal / Biscuit / Soap">
-<div class="row"><div><label>পণ্যের পরিমাণ</label><input type="number" id="d_qty" value="50"></div><div><label>একক</label><select id="d_unit"><option value="Piece">Piece / Pcs</option><option value="Kg">Kg</option><option value="Packet">Packet</option><option value="Bosta">Bosta / Sack</option><option value="Litre">Litre</option></select></div></div>
-<div class="row"><div><label>কেনা দাম - প্রতি পিস (টাকা)</label><input type="number" id="d_buy" value="80"></div><div><label>বেচা দাম - প্রতি পিস (টাকা)</label><input type="number" id="d_sell" value="120"></div></div>
-<label>অতিরিক্ত খরচ (দৈনিক টাকা)</label><input type="number" id="d_extra" value="0">
-<button class="btn btn-blue" onclick="calcDokan()">লাভ বের করুন</button><div id="d_res" class="result"></div><div class="aiBox" id="d_ai" style="display:none"></div></div>
-<div class="card"><h3>💸 বিকাশ / নগদ চার্জ</h3><label>টাকার পরিমাণ (টাকা)</label><input type="number" id="d_bkash" value="10000"><select id="d_bkashType"><option value="18.5">bKash Send - 18.5 / 1000</option><option value="14.9">bKash Cash Out App - 14.9 / 1000</option><option value="11.49">Nagad Cash Out - 11.49 / 1000</option></select><button class="btn btn-blue" onclick="calcBkash()">চার্জ হিসাব</button><div id="d_bkashRes" class="result"></div><button class="btn btn-print" onclick="printTab('dokan')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div id="gold" class="panel"><button class="backBtn" onclick="showCategory('life')">← ফিরে যান</button><div class="card"><h3>✨ স্বর্ণ কনভার্টার - ভরি ↔ গ্রাম</h3><label>ভরি</label><input type="number" id="g_bori" value="2" oninput="calcGoldConvert()"><label>গ্রাম</label><input type="number" id="g_gram" value="23.32" oninput="calcGoldConvert2()"><div id="g_convRes" class="result"></div><p class="small">1 Bori = 11.664 Gram = 16 Ana = 96 Roti</p></div>
-<div class="card"><h3>💰 স্বর্ণের দাম - ২২k / ২১k / ১৮k</h3>
-<label>🌍 আন্তর্জাতিক বাজার - স্বর্ণ প্রতি আউন্স (USD)</label><input type="number" id="g_intl" value="2650" oninput="syncGoldFromIntl()">
-<label>ডলার রেট - ১ USD = কত টাকা?</label><input type="number" id="g_usd" value="110" oninput="syncGoldFromIntl()">
+<button class="btn btn-heart" onclick="calcMatchNew()">❤️ Check Compatibility - 10 Features</button><div id="m_res" class="result" style="display:none"></div><div class="matchBar" id="m_bar" style="display:none"><div class="matchFill" id="m_fill"></div></div><div id="m_detail" class="result" style="display:none"></div>
+<button class="share" onclick="shareMatch()">📱 Share Match Report</button><button class="btn btn-print" onclick="printTab('biye')">🖨️ Print Result Only</button></div></div></div>
+<div id="dokan" class="panel"><button class="backBtn" onclick="showCategory('life')">← Back</button><div class="card"><h3>🏪 Shop Pricing + Profit</h3>
+<label>Product Name</label><input id="d_name" value="Chal / Biscuit / Soap">
+<div class="row"><div><label>Quantity</label><input type="number" id="d_qty" value="50"></div><div><label>Unit</label><select id="d_unit"><option value="Piece">Piece / Pcs</option><option value="Kg">Kg</option><option value="Packet">Packet</option><option value="Bosta">Bosta / Sack</option><option value="Litre">Litre</option></select></div></div>
+<div class="row"><div><label>Buy Price - Per Piece (Taka)</label><input type="number" id="d_buy" value="80"></div><div><label>Sell Price - Per Piece (Taka)</label><input type="number" id="d_sell" value="120"></div></div>
+<label>Extra Cost (Daily Taka)</label><input type="number" id="d_extra" value="0">
+<button class="btn btn-blue" onclick="calcDokan()">Calculate Profit</button><div id="d_res" class="result"></div><div class="aiBox" id="d_ai" style="display:none"></div></div>
+<div class="card"><h3>💸 bKash / Nagad Charge</h3><label>Amount (Taka)</label><input type="number" id="d_bkash" value="10000"><select id="d_bkashType"><option value="18.5">bKash Send - 18.5 / 1000</option><option value="14.9">bKash Cash Out App - 14.9 / 1000</option><option value="11.49">Nagad Cash Out - 11.49 / 1000</option></select><button class="btn btn-blue" onclick="calcBkash()">Calculate Charge</button><div id="d_bkashRes" class="result"></div><button class="btn btn-print" onclick="printTab('dokan')">🖨️ Print Result Only</button></div></div>
+<div id="gold" class="panel"><button class="backBtn" onclick="showCategory('life')">← Back</button><div class="card"><h3>✨ Gold Converter - Bori ↔ Gram</h3><label>Bori</label><input type="number" id="g_bori" value="2" oninput="calcGoldConvert()"><label>Gram</label><input type="number" id="g_gram" value="23.32" oninput="calcGoldConvert2()"><div id="g_convRes" class="result"></div><p class="small">1 Bori = 11.664 Gram = 16 Ana = 96 Roti</p></div>
+<div class="card"><h3>💰 Gold Price - 22k / 21k / 18k</h3>
+<label>🌍 International Market - Gold Per Ounce (USD)</label><input type="number" id="g_intl" value="2650" oninput="syncGoldFromIntl()">
+<label>Dollar Rate - 1 USD = How Many Taka?</label><input type="number" id="g_usd" value="110" oninput="syncGoldFromIntl()">
 <div class="aiBox"><b>🤖 AI Gold Price - 2 Bazar</b><div id="gold_ai_show">Loading...</div></div>
-<label>স্বর্ণ প্রতি ভরি (টাকা) - ২২k - লোকাল বাজার</label><input type="number" id="g_price22" value="145000" oninput="syncGoldFromLocal()">
-<label>আপনার স্বর্ণ - ভরি</label><input type="number" id="g_myBori" value="3"><label>ক্যারেট</label><select id="g_carat"><option value="1">22k - 100%</option><option value="0.954">21k - 95.4%</option><option value="0.818">18k - 81.8%</option></select><label>মজুরি প্রতি ভরি (টাকা)</label><input type="number" id="g_mojuri" value="5000"><label>ভ্যাট %</label><input type="number" id="g_vat" value="5"><button class="btn btn-gold" onclick="calcGoldPrice()">স্বর্ণের মোট দাম বের করুন</button><div id="g_priceRes" class="result"></div><button class="btn btn-print" onclick="printTab('gold')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div id="bari" class="panel"><button class="backBtn" onclick="showCategory('life')">← ফিরে যান</button><div class="card"><h3>🏗️ বাড়ি নির্মাণ খরচ</h3><label>মোট স্কয়ার ফুট</label><input type="number" id="br_sqft" value="1500"><label>তলা / ফ্লোর</label><input type="number" id="br_floor" value="2"><label>খরচ প্রতি স্কয়ার ফুট (টাকা)</label><select id="br_rate"><option value="1800">Normal - 1800 Tk/sqft</option><option value="2200">Medium - 2200 Tk/sqft</option><option value="2800">Premium - 2800 Tk/sqft</option></select><button class="btn btn-orange" onclick="calcBari()">বাড়ির মোট খরচ বের করুন</button><div id="br_res" class="result"></div></div>
-<div class="card"><h3>🧱 মালামাল - সিমেন্ট / রড / ইট / বালি</h3><label>স্কয়ার ফুট</label><input type="number" id="br_mSqft" value="1500">
-<label>সিমেন্টের দাম - প্রতি বস্তা (টাকা)</label><input type="number" id="mat_cementP" value="580">
-<label>রডের দাম - প্রতি কেজি (টাকা)</label><input type="number" id="mat_rodP" value="95">
-<label>ইটের দাম - প্রতি ১০০০ পিস (টাকা)</label><input type="number" id="mat_brickP" value="13500">
-<label>বালি - প্রতি ট্রাক (টাকা)</label><input type="number" id="mat_sandP" value="8500">
-<button class="btn btn-orange" onclick="calcMaterial()">মালামালের লিস্ট + দাম বের করুন</button><div id="br_matRes" class="result"></div><div class="aiBox" id="bari_ai" style="display:none"></div><button class="btn btn-print" onclick="printTab('bari')">🖨️ শুধু রেজাল্ট প্রিন্ট করুন</button></div></div>
-<div class="card" style="margin:10px"><h3>🔒 গোপনীয়তা নীতি</h3><p style="font-size:12px;line-height:1.7">এই অ্যাপ আপনার টিআইএন, ছবি, নাম বা হিসাব সার্ভারে সংরক্ষণ করে না। সব হিসাব আপনার ফোনেই হয়। Google AdSense বিজ্ঞাপন দেখানোর জন্য কুকি ব্যবহার করতে পারে।</p><p style="font-size:12px;margin-top:6px">যোগাযোগ: physiologypro.contact@gmail.com<br>তৈরি করেছেন: Dr. Sumaiya Mohammad, Bangladesh</p></div>
+<label>Gold Per Bori (Taka) - 22k - Local Market</label><input type="number" id="g_price22" value="145000" oninput="syncGoldFromLocal()">
+<label>Your Gold - Bori</label><input type="number" id="g_myBori" value="3"><label>Carat</label><select id="g_carat"><option value="1">22k - 100%</option><option value="0.954">21k - 95.4%</option><option value="0.818">18k - 81.8%</option></select><label>Making Charge Per Bori (Taka)</label><input type="number" id="g_mojuri" value="5000"><label>VAT %</label><input type="number" id="g_vat" value="5"><button class="btn btn-gold" onclick="calcGoldPrice()">Calculate Gold Total</button><div id="g_priceRes" class="result"></div><button class="btn btn-print" onclick="printTab('gold')">🖨️ Print Result Only</button></div></div>
+<div id="bari" class="panel"><button class="backBtn" onclick="showCategory('life')">← Back</button><div class="card"><h3>🏗️ Building Cost</h3><label>Total Square Feet</label><input type="number" id="br_sqft" value="1500"><label>Floor</label><input type="number" id="br_floor" value="2"><label>Cost Per Square Feet (Taka)</label><select id="br_rate"><option value="1800">Normal - 1800 Tk/sqft</option><option value="2200">Medium - 2200 Tk/sqft</option><option value="2800">Premium - 2800 Tk/sqft</option></select><button class="btn btn-orange" onclick="calcBari()">Calculate Building Total</button><div id="br_res" class="result"></div></div>
+<div class="card"><h3>🧱 Materials - Cement / Rod / Brick / Sand</h3><label>Square Feet</label><input type="number" id="br_mSqft" value="1500">
+<label>Cement Price - Per Bag (Taka)</label><input type="number" id="mat_cementP" value="580">
+<label>Rod Price - Per Kg (Taka)</label><input type="number" id="mat_rodP" value="95">
+<label>Brick Price - Per 1000 Pcs (Taka)</label><input type="number" id="mat_brickP" value="13500">
+<label>Sand - Per Truck (Taka)</label><input type="number" id="mat_sandP" value="8500">
+<button class="btn btn-orange" onclick="calcMaterial()">Materials List + Price</button><div id="br_matRes" class="result"></div><div class="aiBox" id="bari_ai" style="display:none"></div><button class="btn btn-print" onclick="printTab('bari')">🖨️ Print Result Only</button></div></div>
+<div class="card" style="margin:10px"><h3>🔒 Privacy Policy</h3><p style="font-size:12px;line-height:1.7">This app does NOT save your TIN, photo, name or calculation on any server. All calculations happen on your phone. Google AdSense may use cookies to show ads.</p><p style="font-size:12px;margin-top:6px">Contact: physiologypro.contact@gmail.com<br>Created by: Dr. Sumaiya Mohammad, Bangladesh</p></div>
 <div class="footer"><b>Hisaab - Calculators 12in1</b><br>Developed by Dr. Sumaiya Mohammad • Bangladesh 🇧🇩<br>Islam 5in1 + Life 7in1 • Zakat Fitra Faraiz Qurbani Tasbih | Tax Jomi Biye Dokan Gold Bari General Donation<br>For Good Purpose Donation: bKash 01841701642<br><span style="font-size:9px">General Donation Only - We do NOT collect Zakat</span><br>© 2026 Dr. Sumaiya Mohammad - All Rights Reserved</div>
-<div style="margin:14px 10px 0"><h3 style="text-align:center">💎 Hisaab PRO - সবার জন্য</h3><p style="text-align:center;font-size:11px;color:#666">যে কেউ নিতে পারবে - সবার জন্য</p></div>
+<div style="margin:14px 10px 0"><h3 style="text-align:center">💎 Hisaab PRO - For Everyone</h3><p style="text-align:center;font-size:11px;color:#666">Anyone can take - For everyone</p></div>
 <div class="proWrap">
-<div class="proCard"><b>🆓 FREE</b><div class="price">৳0</div><p style="font-size:11px;color:#666">সবার জন্য - ফ্রি</p><ul><li>✅ সব ক্যালকুলেটর</li><li>✅ প্রিন্ট রেজাল্ট</li><li>❌ বিজ্ঞাপন থাকবে</li><li>❌ অগ্রাধিকার সহায়তা নেই</li></ul><button class="btn" style="background:#64748b" onclick="alert('You are already on FREE!')">FREE</button></div>
-<div class="proCard pro"><b>💎 PRO</b><div class="price">৳500 <span style="font-size:11px">/ বছরে</span></div><p style="font-size:11px">প্রতি বছর ৫০০ টাকা • যে কোনো সময় বাতিল করা যাবে</p><ul><li>✅ সব ক্যালকুলেটর</li><li>✅ কোনো বিজ্ঞাপন নেই</li><li>✅ অগ্রাধিকার সহায়তা</li><li>✅ ভবিষ্যৎ আপডেট ফ্রি</li></ul><button class="btn btn-tax" onclick="buyPro()">🚀 PRO - 500 Tk / Year</button><p style="font-size:11px;margin-top:6px">bKash Send Money:<br><b>01841701642</b><br>Ref: PRO Hisaab Yearly</p></div></div>
+<div class="proCard"><b>🆓 FREE</b><div class="price">৳0</div><p style="font-size:11px;color:#666">For everyone - Free</p><ul><li>✅ All Calculators</li><li>✅ Print Result</li><li>❌ Ads will show</li><li>❌ No Priority Support</li></ul><button class="btn" style="background:#64748b" onclick="alert('You are already on FREE!')">FREE</button></div>
+<div class="proCard pro"><b>💎 PRO</b><div class="price">৳500 <span style="font-size:11px">/ Year</span></div><p style="font-size:11px">500 Taka Per Year • Cancel Anytime</p><ul><li>✅ All Calculators</li><li>✅ No Ads</li><li>✅ Priority Support</li><li>✅ Future Updates Free</li></ul><button class="btn btn-tax" onclick="buyPro()">🚀 PRO - 500 Tk / Year</button><p style="font-size:11px;margin-top:6px">bKash Send Money:<br><b>01841701642</b><br>Ref: PRO Hisaab Yearly</p></div></div>
 <div class="adBox" id="adBox2"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
 <div class="bottomNav"><div class="active" onclick="goBottom('home',this)">🏠<br>Home</div><div onclick="goBottom('islamic',this)">🕌<br>Islamic</div><div onclick="goBottom('life',this)">🏡<br>Life</div><div onclick="goBottom('love',this)">💘<br>Love</div></div>
-<div id="ratingPopup"><div class="box"><div style="font-size:44px">⭐⭐⭐⭐⭐</div><h3>অ্যাপটি ভালো লেগেছে?</h3><p style="font-size:13px;margin:8px 0">৫ স্টার দিলে আরও নতুন ক্যালকুলেটর আসবে!</p><button class="btn btn-tax" onclick="rateApp()">⭐ 5 Star</button><button class="btn" style="background:#eee;color:#333" onclick="closeRating()">পরে দিবো</button></div></div>
+<div id="ratingPopup"><div class="box"><div style="font-size:44px">⭐⭐⭐⭐⭐</div><h3>Did you like the app?</h3><p style="font-size:13px;margin:8px 0">Give 5 Star, more new calculators will come!</p><button class="btn btn-tax" onclick="rateApp()">⭐ 5 Star</button><button class="btn" style="background:#eee;color:#333" onclick="closeRating()">Later</button></div></div>
 <script>
-let curLang=localStorage.getItem('appLang')||'bn',curTab='tax',curCat='life';
+let curLang=localStorage.getItem('appLang')||'en',curTab='tax',curCat='life';
 let deferredPrompt=null;
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;var b=document.getElementById('installBtn');if(b)b.style.display='inline-block';});
 function installPWA(){if(deferredPrompt){deferredPrompt.prompt();deferredPrompt.userChoice.then(function(){deferredPrompt=null;document.getElementById('installBtn').style.display='none';});}else{alert(curLang==='bn'?'Chrome → ৩ ডট → Add to Home Screen চাপুন':'Chrome → 3 dots → Add to Home Screen');}}
@@ -313,7 +313,7 @@ function calcMaterial(){var sq=+document.getElementById('br_mSqft').value||0;var
 function toggleDark(){document.body.classList.toggle('dark');localStorage.setItem('hisaabDark',document.body.classList.contains('dark')?'1':'0');}
 if(localStorage.getItem('hisaabDark')==='1')document.body.classList.add('dark');
 function goBottom(where,el){document.querySelectorAll('.bottomNav div').forEach(function(d){d.classList.remove('active');});if(el)el.classList.add('active');if(where==='home')window.scrollTo({top:0,behavior:'smooth'});if(where==='islamic')showCategory('islamic');if(where==='life')showCategory('life');if(where==='love'){showCategory('life');showTab(null,'biye','life');showBiyeSub('match',document.querySelectorAll('.subTabs button')[2]);window.scrollTo({top:0,behavior:'smooth'});}}
-var DAILY_TIPS=["💡 আজকের টিপস: ডিপিএস-এ মাসে ৫,০০০ টাকা রাখলে কর কমবে + সঞ্চয়ও হবে।","🕌 আজকের হাদিস: দান করলে সম্পদ কমে না, বাড়ে।","💍 বিয়ের টিপস: দেনমোহর কম রাখা সুন্নাহ, বরকত বাড়ে।","🏡 জমির টিপস: জমি কেনার আগে অবশ্যই সিএস / আরএস / বিএস খতিয়ান মিলিয়ে নেবেন।","🏪 দোকানের টিপস: লাভ ২০-২৫% রাখলে ক্রেতাও থাকবে, লাভও থাকবে।","✨ স্বর্ণের টিপস: ২২ ক্যারেট স্বর্ণ কেনার আগে বাজুস মেমো অবশ্যই নেবেন।","🧾 করের টিপস: রিটার্ন দেওয়ার আগে টিআইএন + এনআইডি + ব্যাংক স্টেটমেন্ট প্রস্তুত রাখুন।"];
+var DAILY_TIPS=["💡 Today's Tip: Saving 5,000 Taka monthly in DPS will reduce tax + increase savings.","🕌 Today's Hadith: Giving charity never reduces wealth, it increases it.","💍 Wedding Tip: Keeping Mahr low is Sunnah, it increases blessing.","🏡 Land Tip: Before buying land, always match CS / RS / BS records.","🏪 Shop Tip: Keeping profit 20-25% will keep customers + profit.","✨ Gold Tip: Before buying 22k gold, always take BAJUS memo.","🧾 Tax Tip: Before filing return, keep TIN + NID + Bank Statement ready."];
 document.getElementById('dailyTipBox').innerText=DAILY_TIPS[new Date().getDate() % DAILY_TIPS.length];
 function playTik(){try{var a=new (window.AudioContext||window.webkitAudioContext)();var o=a.createOscillator();o.frequency.value=900;o.connect(a.destination);o.start();setTimeout(function(){o.stop();},80);}catch(e){}}
 function showConfetti(){for(var i=0;i<14;i++){var s=document.createElement('div');s.className='confetti';s.innerText=['🎉','⭐','💰','✨'][i%4];s.style.left=(Math.random()*90)+'vw';document.body.appendChild(s);(function(el){setTimeout(function(){el.remove();},2000);})(s);}}
@@ -321,9 +321,9 @@ function showHearts(){for(var i=0;i<10;i++){var s=document.createElement('div');
 var openCount=+(localStorage.getItem('hisaabOpen')||0)+1;localStorage.setItem('hisaabOpen',openCount);
 if(openCount===3)setTimeout(function(){document.getElementById('ratingPopup').style.display='flex';},3000);
 function closeRating(){document.getElementById('ratingPopup').style.display='none';}
-function rateApp(){closeRating();shareApp();alert('ধন্যবাদ! ⭐⭐⭐⭐⭐');}
-function buyPro(){var msg='💎 Hisaab PRO - ৳৫০০ / বছরে\n\n১. বিকাশ Send Money: 01841701642\n২. Ref: PRO Hisaab Yearly\n৩. TrxID টি নিচে লিখুন';alert(msg);var trx=prompt('বিকাশ TrxID লিখুন:');if(trx&&trx.length>=6){var expiry=new Date();expiry.setFullYear(expiry.getFullYear()+1);localStorage.setItem('hisaabPro','1');localStorage.setItem('hisaabProExpiry',expiry.toISOString());alert('🎉 ধন্যবাদ! PRO ১ বছরের জন্য Unlock হয়ে গেছে! মেয়াদ শেষ: '+expiry.toLocaleDateString('bn-BD')+' TrxID: '+trx);location.reload();}}
-function applyProAds(){var expiry=localStorage.getItem('hisaabProExpiry');if(expiry&&new Date()>new Date(expiry)){localStorage.removeItem('hisaabPro');localStorage.removeItem('hisaabProExpiry');}if(localStorage.getItem('hisaabPro')==='1'){document.querySelectorAll('.adBox').forEach(function(a){a.style.display='none';});var pw=document.querySelector('.proWrap');if(pw)pw.innerHTML='<div style="text-align:center;background:#e8f5e9;padding:16px;border-radius:16px;margin:10px"><b style="color:#006A4E">✅ আপনি এখন PRO User! ধন্যবাদ! 💎</b><br><span style="font-size:12px">Hisaab PRO - Dr. Sumaiya Mohammad, Bangladesh</span></div>';}}
+function rateApp(){closeRating();shareApp();alert('Thank you! ⭐⭐⭐⭐⭐');}
+function buyPro(){var msg='💎 Hisaab PRO - 500 Tk / Year\n\n1. bKash Send Money: 01841701642\n2. Ref: PRO Hisaab Yearly\n3. Write TrxID below';alert(msg);var trx=prompt('Enter bKash TrxID:');if(trx&&trx.length>=6){var expiry=new Date();expiry.setFullYear(expiry.getFullYear()+1);localStorage.setItem('hisaabPro','1');localStorage.setItem('hisaabProExpiry',expiry.toISOString());alert('🎉 Thank you! PRO Unlocked for 1 Year! Expiry: '+expiry.toLocaleDateString('en-GB')+' TrxID: '+trx);location.reload();}}
+function applyProAds(){var expiry=localStorage.getItem('hisaabProExpiry');if(expiry&&new Date()>new Date(expiry)){localStorage.removeItem('hisaabPro');localStorage.removeItem('hisaabProExpiry');}if(localStorage.getItem('hisaabPro')==='1'){document.querySelectorAll('.adBox').forEach(function(a){a.style.display='none';});var pw=document.querySelector('.proWrap');if(pw)pw.innerHTML='<div style="text-align:center;background:#e8f5e9;padding:16px;border-radius:16px;margin:10px"><b style="color:#006A4E">✅ You are now PRO User! Thank you! 💎</b><br><span style="font-size:12px">Hisaab PRO - Dr. Sumaiya Mohammad, Bangladesh</span></div>';}}
 buildMatchFeatures();
 setLang(curLang);loadPrice();resetTasbih();calcJomi();calcGoldConvert();updateGoldAI();totalToday=+(localStorage.getItem('tasbih_total_v7')||0);taxRefreshUI();calcTax();applyProAds();
 </script></body></html>
