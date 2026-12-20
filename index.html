@@ -326,4 +326,17 @@ function buyPro(){var msg='💎 Hisaab PRO - 500 Tk / Year\n\n1. bKash Send Mone
 function applyProAds(){var expiry=localStorage.getItem('hisaabProExpiry');if(expiry&&new Date()>new Date(expiry)){localStorage.removeItem('hisaabPro');localStorage.removeItem('hisaabProExpiry');}if(localStorage.getItem('hisaabPro')==='1'){document.querySelectorAll('.adBox').forEach(function(a){a.style.display='none';});var pw=document.querySelector('.proWrap');if(pw)pw.innerHTML='<div style="text-align:center;background:#e8f5e9;padding:16px;border-radius:16px;margin:10px"><b style="color:#006A4E">✅ You are now PRO User! Thank you! 💎</b><br><span style="font-size:12px">Hisaab PRO - Dr. Sumaiya Mohammad, Bangladesh</span></div>';}}
 buildMatchFeatures();
 setLang(curLang);loadPrice();resetTasbih();calcJomi();calcGoldConvert();updateGoldAI();totalToday=+(localStorage.getItem('tasbih_total_v7')||0);taxRefreshUI();calcTax();applyProAds();
-</script></body></html>
+</script>
+<!-- Hisaab - About + Warning + Privacy - Homepage Section -->
+<section style="max-width:800px; margin:30px auto; padding:20px; background:#fff8e1; border-radius:12px; font-family:sans-serif; line-height:1.7; color:#333;">
+  <h2 style="text-align:center;">About Hisaab App</h2>
+  <p><b>Hisaab</b> is a Universal App for everyone. Islamic 5in1 + Life 7in1 - TAX, LAND, WEDDING, SHOP, GOLD, BUILDING - sob hisab ek jaygay. Eta diye apni zakat, tax, jomir hisab, biyer budget, swarner dam - sob 10 second e ber korte parben.</p>
+
+  <h3 style="color:#d32f2f;">⚠️ Warning - Must Read</h3>
+  <p><b>This app is NOT a govt app.</b> Links are only for official govt sites. Amader hisab shudhu dharona dewar jonno. Official kajer jonno obossoi govt website / office e jogajog korben.</p>
+
+  <h3>🔒 Privacy Policy</h3>
+  <p>This app does <b>NOT</b> save your TIN, photo, name or any personal data. Sob hisab apnar mobile ei hoy, amader server e kichu jay na. Apni nischinte bebohar korte paren.</p>
+
+  <p style="text-align:center; font-size:13px; color:#777;">Developed by Dr. Sumaiya Mohammad | Bangladesh | Hisaab - Universal App</p>
+</section></body></html>
